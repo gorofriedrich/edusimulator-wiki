@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EduSimulator — Perks Wiki</title>
+<meta name="description" content="Auto-generated perk reference for EduSimulator.">
+<style>
+  :root {
+    --bg: #0c0d10;
+    --panel: #16181d;
+    --panel-2: #1e2128;
+    --line: #2a2e37;
+    --text: #e7e9ee;
+    --muted: #9aa1ad;
+    --accent: #7fd1ff;
+    --accent-2: #ffcf6b;
+    --chip: #232732;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font: 15px/1.55 system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); }
+  header {
+    position: sticky; top: 0; z-index: 10;
+    background: linear-gradient(180deg, rgba(12,13,16,.98), rgba(12,13,16,.92));
+    border-bottom: 1px solid var(--line);
+    backdrop-filter: blur(6px);
+  }
+  .bar {
+    max-width: 1180px; margin: 0 auto; padding: 14px 20px;
+    display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+  }
+  .title { display: flex; align-items: baseline; gap: 10px; margin-right: auto; }
+  .title h1 { font-size: 20px; margin: 0; letter-spacing: .3px; }
+  .title .sub { color: var(--muted); font-size: 13px; }
+  .badge {
+    font-size: 12px; color: var(--bg); background: var(--accent-2);
+    padding: 2px 8px; border-radius: 999px; font-weight: 700; white-space: nowrap;
+  }
+  #search {
+    flex: 1 1 240px; min-width: 180px; max-width: 420px;
+    background: var(--panel-2); border: 1px solid var(--line); color: var(--text);
+    padding: 9px 12px; border-radius: 10px; font-size: 14px; outline: none;
+  }
+  #search:focus { border-color: var(--accent); }
+
+  main { max-width: 1180px; margin: 0 auto; padding: 20px; }
+
+  .filters { display: flex; flex-direction: column; gap: 10px; margin-bottom: 18px; }
+  .filter-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .filter-row .label { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .6px; width: 64px; flex: 0 0 auto; }
+  .chip {
+    background: var(--chip); border: 1px solid var(--line); color: var(--text);
+    padding: 4px 10px; border-radius: 999px; font-size: 12.5px; cursor: pointer;
+    user-select: none; transition: border-color .12s, background .12s;
+  }
+  .chip:hover { border-color: var(--accent); }
+  .chip.active { background: var(--accent); color: var(--bg); border-color: var(--accent); font-weight: 600; }
+
+  .count { color: var(--muted); font-size: 13px; margin-bottom: 12px; }
+
+  .grid {
+    display: grid; gap: 14px;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  }
+  .card {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 14px;
+    padding: 14px; cursor: pointer; display: flex; gap: 12px; align-items: center;
+    transition: border-color .12s, transform .08s, background .12s;
+  }
+  .card:hover { border-color: var(--accent); background: var(--panel-2); transform: translateY(-1px); }
+  .card img { width: 52px; height: 52px; object-fit: contain; flex: 0 0 auto; image-rendering: auto; }
+  .card .meta { min-width: 0; }
+  .card .pname { font-weight: 650; font-size: 15px; }
+  .card .pid { color: var(--muted); font-size: 12px; }
+  .card .tags { margin-top: 5px; display: flex; gap: 5px; flex-wrap: wrap; }
+  .tag {
+    font-size: 11px; color: var(--accent); background: rgba(127,209,255,.08);
+    border: 1px solid rgba(127,209,255,.22); padding: 1px 7px; border-radius: 999px;
+  }
+
+  /* Detail dialog */
+  .overlay {
+    position: fixed; inset: 0; background: rgba(0,0,0,.66);
+    display: none; align-items: flex-start; justify-content: center;
+    padding: 40px 16px; overflow-y: auto; z-index: 50;
+  }
+  .overlay.open { display: flex; }
+  .detail {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 16px;
+    max-width: 640px; width: 100%; padding: 24px;
+  }
+  .detail .head { display: flex; gap: 16px; align-items: flex-start; }
+  .detail img { width: 84px; height: 84px; object-fit: contain; flex: 0 0 auto; }
+  .detail h2 { margin: 0 0 4px; font-size: 24px; }
+  .detail .ids { color: var(--muted); font-size: 13px; }
+  .detail .close {
+    margin-left: auto; background: var(--panel-2); border: 1px solid var(--line);
+    color: var(--text); border-radius: 10px; width: 34px; height: 34px; cursor: pointer; font-size: 18px;
+  }
+  .detail .close:hover { border-color: var(--accent); }
+  .section { margin-top: 18px; }
+  .section h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .7px; color: var(--muted); margin: 0 0 6px; }
+  .desc { background: var(--panel-2); border-left: 3px solid var(--accent); padding: 12px 14px; border-radius: 0 10px 10px 0; }
+  .kv { display: flex; flex-wrap: wrap; gap: 6px; }
+
+  footer { max-width: 1180px; margin: 0 auto; padding: 24px 20px 48px; color: var(--muted); font-size: 12.5px; }
+  .empty { color: var(--muted); padding: 40px 0; text-align: center; }
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <div class="title">
+      <h1>EduSimulator Perks</h1>
+      <span class="sub">auto-generated reference</span>
+    </div>
+    <span class="badge" id="version" title="Game version this data was generated from">v…</span>
+    <input id="search" type="search" placeholder="Search perks…" autocomplete="off" aria-label="Search perks">
+  </div>
+</header>
+
+<main>
+  <div class="filters" id="filters"></div>
+  <div class="count" id="count"></div>
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty" hidden>No perks match the current filters.</div>
+</main>
+
+<div class="overlay" id="overlay" role="dialog" aria-modal="true">
+  <div class="detail" id="detail"></div>
+</div>
+
+<footer id="footer"></footer>
+
+<script>
+// Paths are relative to the published site root and mirror the repo layout
+// produced by the perks-docs workflow.
+const PERKS_URL = "./docs/perks.json";
+const VERSION_URL = "./version.json";
+
+const state = { perks: [], q: "", filters: { tags: new Set(), types: new Set(), subtypes: new Set() } };
+
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+// Godot BBCode -> HTML. Escape first, then translate the tags our perk
+// descriptions actually use. Colors are preserved (HTML can show them);
+// unknown tags are dropped so stray markup never leaks to the page.
+function bbcode(text) {
+  let t = esc(text);
+  t = t.replace(/\[color=([#\w]+)\]/gi, (_, c) => `<span style="color:${esc(c)}">`).replace(/\[\/color\]/gi, "</span>");
+  t = t.replace(/\[b\]/gi, "<strong>").replace(/\[\/b\]/gi, "</strong>");
+  t = t.replace(/\[i\]/gi, "<em>").replace(/\[\/i\]/gi, "</em>");
+  t = t.replace(/\[u\]/gi, "<u>").replace(/\[\/u\]/gi, "</u>");
+  t = t.replace(/\[s\]/gi, "<s>").replace(/\[\/s\]/gi, "</s>");
+  t = t.replace(/\[\/?[^\]]+\]/g, "");
+  return t.replace(/\n/g, "<br>");
+}
+
+function displayName(p) { return p.display_name || p.display_name_key || p.slug; }
+
+// Mirrors render_perks.py: an unlock hint that is empty or still equal to
+// its translation key means "available from the start".
+function unlockText(p) {
+  const u = (p.unlock_hint || "").trim();
+  if (u && u !== p.unlock_hint_key) return bbcode(u);
+  return "<em>Unlocked by default.</em>";
+}
+
+function uniqueValues(key) {
+  const s = new Set();
+  for (const p of state.perks) for (const v of (p[key] || [])) s.add(v);
+  return [...s].sort();
+}
+
+function renderFilters() {
+  const groups = [["tags", "Tag"], ["types", "Type"], ["subtypes", "Subtype"]];
+  const el = document.getElementById("filters");
+  el.innerHTML = "";
+  for (const [key, label] of groups) {
+    const values = uniqueValues(key);
+    if (!values.length) continue;
+    const row = document.createElement("div");
+    row.className = "filter-row";
+    row.innerHTML = `<span class="label">${label}</span>`;
+    for (const v of values) {
+      const chip = document.createElement("span");
+      chip.className = "chip" + (state.filters[key].has(v) ? " active" : "");
+      chip.textContent = v;
+      chip.onclick = () => {
+        state.filters[key].has(v) ? state.filters[key].delete(v) : state.filters[key].add(v);
+        render();
+      };
+      row.appendChild(chip);
+    }
+    el.appendChild(row);
+  }
+}
+
+function matches(p) {
+  if (state.q) {
+    const hay = (displayName(p) + " " + (p.description || "") + " " + (p.tags || []).join(" ")).toLowerCase();
+    if (!hay.includes(state.q)) return false;
+  }
+  for (const key of ["tags", "types", "subtypes"]) {
+    for (const want of state.filters[key]) {
+      if (!(p[key] || []).includes(want)) return false;
+    }
+  }
+  return true;
+}
+
+function card(p) {
+  const tags = (p.tags || []).map((t) => `<span class="tag">${esc(t)}</span>`).join("");
+  const icon = p.icon_path ? `<img src="${esc(p.icon_path)}" alt="" loading="lazy">` : "";
+  return `<div class="card" data-id="${p.id}">
+    ${icon}
+    <div class="meta">
+      <div class="pname">${esc(displayName(p))}</div>
+      <div class="pid">#${p.id}</div>
+      <div class="tags">${tags}</div>
+    </div>
+  </div>`;
+}
+
+function render() {
+  renderFilters();
+  const shown = state.perks.filter(matches).sort((a, b) => a.id - b.id);
+  const grid = document.getElementById("grid");
+  grid.innerHTML = shown.map(card).join("");
+  for (const c of grid.querySelectorAll(".card")) {
+    c.onclick = () => openDetail(Number(c.dataset.id));
+  }
+  document.getElementById("empty").hidden = shown.length > 0;
+  document.getElementById("count").textContent =
+    `${shown.length} of ${state.perks.length} perks`;
+}
+
+function chipList(label, values) {
+  if (!values || !values.length) return "";
+  return `<div class="section"><h3>${label}</h3><div class="kv">${
+    values.map((v) => `<span class="tag">${esc(v)}</span>`).join("")
+  }</div></div>`;
+}
+
+function openDetail(id) {
+  const p = state.perks.find((x) => x.id === id);
+  if (!p) return;
+  const icon = p.icon_path ? `<img src="${esc(p.icon_path)}" alt="">` : "";
+  const cd = p.skill_cooldown_time > 0
+    ? `<div class="section"><h3>Cooldown</h3>${p.skill_cooldown_time}s</div>` : "";
+  document.getElementById("detail").innerHTML = `
+    <div class="head">
+      ${icon}
+      <div>
+        <h2>${esc(displayName(p))}</h2>
+        <div class="ids">ID ${p.id} · <code>${esc(p.slug)}</code></div>
+      </div>
+      <button class="close" aria-label="Close" onclick="closeDetail()">×</button>
+    </div>
+    <div class="section"><h3>Description (Level 1)</h3>
+      <div class="desc">${bbcode(p.description) || "<em>(no description set)</em>"}</div>
+    </div>
+    <div class="section"><h3>Unlock</h3>${unlockText(p)}</div>
+    ${cd}
+    ${chipList("Tags", p.tags)}
+    ${chipList("Types", p.types)}
+    ${chipList("Subtypes", p.subtypes)}
+  `;
+  document.getElementById("overlay").classList.add("open");
+}
+function closeDetail() { document.getElementById("overlay").classList.remove("open"); }
+
+document.getElementById("overlay").onclick = (e) => { if (e.target.id === "overlay") closeDetail(); };
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeDetail(); });
+document.getElementById("search").oninput = (e) => { state.q = e.target.value.trim().toLowerCase(); render(); };
+
+async function boot() {
+  try {
+    const [perks, version] = await Promise.all([
+      fetch(PERKS_URL).then((r) => r.json()),
+      fetch(VERSION_URL).then((r) => r.ok ? r.json() : null).catch(() => null),
+    ]);
+    state.perks = Array.isArray(perks) ? perks : [];
+    render();
+    if (version && version.game_version) {
+      document.getElementById("version").textContent = "v" + version.game_version;
+    } else {
+      document.getElementById("version").hidden = true;
+    }
+    const when = version && version.generated_at ? ` · data generated ${esc(version.generated_at)}` : "";
+    document.getElementById("footer").innerHTML =
+      `Auto-generated from the EduSimulator game data. Do not edit by hand${when}.`;
+  } catch (err) {
+    document.getElementById("grid").innerHTML =
+      `<div class="empty">Failed to load perk data: ${esc(err.message)}</div>`;
+  }
+}
+boot();
+</script>
+</body>
+</html>

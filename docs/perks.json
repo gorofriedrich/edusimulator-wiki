@@ -1,0 +1,917 @@
+[
+  {
+    "description": "Your next window vault has [i]60.0%[/i] additional [b]vaulting speed[/b].\n\n[i][color=#777777]This has a cooldown of 30.0 seconds.[/color][/i]",
+    "description_key": "PERK_FINESSE_DESC",
+    "display_name": "Grace",
+    "display_name_key": "PERK_FINESSE_NAME",
+    "icon_path": "assets/ui/perk_icons/leapfrog.png",
+    "id": 0,
+    "skill_cooldown_time": 30.0,
+    "slug": "0-finesse",
+    "subtypes": [],
+    "tags": [
+      "conditional"
+    ],
+    "types": [],
+    "unlock_hint": "",
+    "unlock_hint_key": "",
+    "visible_in_hud": true
+  },
+  {
+    "description": "Vaulting a window will grant you [i]50.0%[/i] additional [b]movement speed[/b] for 2.0 seconds.\n\n[i][color=#777777]This has a cooldown of 40.0 seconds.[/color][/i]",
+    "description_key": "PERK_LITHE_DESC",
+    "display_name": "Parkour",
+    "display_name_key": "PERK_LITHE_NAME",
+    "icon_path": "assets/ui/perk_icons/run.png",
+    "id": 1,
+    "skill_cooldown_time": 40.0,
+    "slug": "1-lithe",
+    "subtypes": [],
+    "tags": [
+      "conditional",
+      "speed"
+    ],
+    "types": [],
+    "unlock_hint": "Reach floor 2.",
+    "unlock_hint_key": "PERK_LITHE_HINT",
+    "visible_in_hud": true
+  },
+  {
+    "description": "You get [i]1.5%[/i] additional [b]movement speed[/b].",
+    "description_key": "PERK_SWIFTNESS_DESC",
+    "display_name": "Swiftness",
+    "display_name_key": "PERK_SWIFTNESS_NAME",
+    "icon_path": "assets/ui/perk_icons/running-shoe.png",
+    "id": 2,
+    "skill_cooldown_time": 0.0,
+    "slug": "2-speed_fragment",
+    "subtypes": [],
+    "tags": [
+      "speed"
+    ],
+    "types": [],
+    "unlock_hint": "",
+    "unlock_hint_key": "",
+    "visible_in_hud": false
+  },
+  {
+    "description": "You obtain an additional +[i]8.0 meters[/i] of [color=#ff0080][b]power switch-aura reading range[/b][/color].",
+    "description_key": "PERK_INSIGHT_DESC",
+    "display_name": "Insight",
+    "display_name_key": "PERK_INSIGHT_NAME",
+    "icon_path": "assets/ui/perk_icons/binoculars.png",
+    "id": 3,
+    "skill_cooldown_time": 0.0,
+    "slug": "3-switchaura_fragment",
+    "subtypes": [],
+    "tags": [
+      "information"
+    ],
+    "types": [],
+    "unlock_hint": "",
+    "unlock_hint_key": "",
+    "visible_in_hud": false
+  },
+  {
+    "description": "You obtain an additional +[i]4.0 meters[/i] of [color=#ff0080][b]window-aura reading range[/b][/color].",
+    "description_key": "PERK_CHANCES_DESC",
+    "display_name": "Chances",
+    "display_name_key": "PERK_CHANCES_NAME",
+    "icon_path": "assets/ui/perk_icons/binoculars.png",
+    "id": 4,
+    "skill_cooldown_time": 0.0,
+    "slug": "4-windowaura_fragment",
+    "subtypes": [],
+    "tags": [
+      "information"
+    ],
+    "types": [],
+    "unlock_hint": "",
+    "unlock_hint_key": "",
+    "visible_in_hud": false
+  },
+  {
+    "description": "After staying still for [i]1.0 seconds[/i] you obtain [i]12.0m[/i] of [b]sight[/b] per second. When your sight reaches the nearest [b]power button[/b], its [b]aura[/b] is revealed for [i]10s[/i]. ([i]60s cooldown[/i])",
+    "description_key": "PERK_DEEP_THINKING_DESC",
+    "display_name": "Deep Thinking",
+    "display_name_key": "PERK_DEEP_THINKING_NAME",
+    "icon_path": "assets/ui/perk_icons/thought-bubble.png",
+    "id": 5,
+    "skill_cooldown_time": 60.0,
+    "slug": "5-deep_thinking",
+    "subtypes": [],
+    "tags": [
+      "conditional",
+      "information"
+    ],
+    "types": [],
+    "unlock_hint": "Stand still for more than 30 seconds during a maze.",
+    "unlock_hint_key": "PERK_DEEP_THINKING_HINT",
+    "visible_in_hud": true
+  },
+  {
+    "description": "For each perk [color=#800000][i]currently on cooldown[/i][/color] you get [i]+0.11 m/s of movement speed[/i] and [i]+2.5m[/i] of [b]sight[/b].",
+    "description_key": "PERK_POCKET_TIME_DESC",
+    "display_name": "Pocket Time",
+    "display_name_key": "PERK_POCKET_TIME_NAME",
+    "icon_path": "assets/ui/perk_icons/pocket-watch.png",
+    "id": 6,
+    "skill_cooldown_time": 0.0,
+    "slug": "6-pocket_time",
+    "subtypes": [],
+    "tags": [
+      "conditional",
+      "speed",
+      "information"
+    ],
+    "types": [],
+    "unlock_hint": "Have at least 2 perks in cooldown at the same time.",
+    "unlock_hint_key": "PERK_POCKET_TIME_HINT",
+    "visible_in_hud": true
+  },
+  {
+    "description": "Powering a button will [color=#007f80][i]reveal the aura of the furthest one[/i][/color] for [i]5.0 seconds[/i].",
+    "description_key": "PERK_INSPIRATION_DESC",
+    "display_name": "Inspiration",
+    "display_name_key": "PERK_INSPIRATION_NAME",
+    "icon_path": "assets/ui/perk_icons/inspiration.png",
+    "id": 7,
+    "skill_cooldown_time": 0.0,
+    "slug": "7-inspiration",
+    "subtypes": [],
+    "tags": [
+      "conditional",
+      "information"
+    ],
+    "types": [],
+    "unlock_hint": "Escape from a floor in 60 seconds or less.",
+    "unlock_hint_key": "PERK_INSPIRATION_HINT",
+    "visible_in_hud": false
+  },
+  {
+    "description": "Reveals [color=#ff0000]EL EDU's[/color] aura for [i]5.0 seconds[/i] when looking in his direction within a [color=#007f80][i]128.0m[/i][/color] range.\n\n[i][color=#777777]This has a cooldown of 45.0 seconds.[/color][/i]",
+    "description_key": "PERK_AWAKENED_SENSE_DESC",
+    "display_name": "Awakened Sense",
+    "display_name_key": "PERK_AWAKENED_SENSE_NAME",
+    "icon_path": "assets/ui/perk_icons/awareness.png",
+    "id": 8,
+    "skill_cooldown_time": 0.0,
+    "slug": "8-awakened_sense",
+    "subtypes": [],
+    "tags": [
+      "conditional",
+      "information"
+    ],
+    "types": [],
+    "unlock_hint": "",
+    "unlock_hint_key": "",
+    "visible_in_hud": true
+  },
+  {
+    "description": "Next perk selection will give you options with [color=#ff7f00]3x[/color] value, this perk is discarded after consumption.",
+    "description_key": "PERK_TRIANGLE_STRATEGY_DESC",
+    "display_name": "Triangle Strategy",
+    "display_name_key": "PERK_TRIANGLE_STRATEGY_NAME",
+    "icon_path": "assets/ui/perk_icons/triangle-target.png",
+    "id": 9,
+    "skill_cooldown_time": 0.0,
+    "slug": "9-triangle_strategy",
+    "subtypes": [],
+    "tags": [],
+    "types": [],
+    "unlock_hint": "Get a perk to level 3.",
+    "unlock_hint_key": "PERK_TRIANGLE_STRATEGY_HINT",
+    "visible_in_hud": true
+  },
+  {
+    "description": "Running progressively increases your speed by [color=#ff7f00]2.5%[/color] per second up to [color=#ff7f00]15.0%[/color].\n[i]Stopping, vaulting[/i] or [i]fastly turning in another direction[/i] [b]ends the effect[/b].\n\n[i][color=#777777]This has a cooldown of 50.0 seconds.[/color][/i]",
+    "description_key": "PERK_MARATHON_DESC",
+    "display_name": "Marathon",
+    "display_name_key": "PERK_MARATHON_NAME",
+    "icon_path": "assets/ui/perk_icons/speedometer.png",
+    "id": 10,
+    "skill_cooldown_time": 0.0,
+    "slug": "10-marathon",
+    "subtypes": [],
+    "tags": [
+      "conditional",
+      "speed"
+    ],
+    "types": [],
+    "unlock_hint": "Travel 12000m (through all your runs).",
+    "unlock_hint_key": "PERK_MARATHON_HINT",
+    "visible_in_hud": true
+  },
+  {
+    "description": "[i][color=#444444]\"Off these bad times I'm going through, just dance, hey...\"[/color][/i]\n\nPowering a button will [color=#ff0080][i]reduce your active cooldowns[/i][/color] by [i]20.0%[/i] of their remaining cooldown.",
+    "description_key": "PERK_MADETOSURVIVE_DESC",
+    "display_name": "Canned Heat",
+    "display_name_key": "PERK_MADETOSURVIVE_NAME",
+    "icon_path": "assets/ui/perk_icons/mighty-force.png",
+    "id": 11,
+    "skill_cooldown_time": 0.0,
+    "slug": "11-made_to_survive",
+    "subtypes": [],
+    "tags": [
+      "conditional"
+    ],
+    "types": [],
+    "unlock_hint": "Reach floor 10.",
+    "unlock_hint_key": "PERK_MADETOSURVIVE_HINT",
+    "visible_in_hud": false
+  },
+  {
+    "description": "Running a [b]loop[/b] that encloses walls or structures grants [color=#008000]+1.0% movement speed[/color] for [color=#808000]8.0 seconds[/color]. Each subsequent loop adds another stack and resets the duration. Stacks up to [color=#000080]5.0 times[/color]. You can loop in either direction or change which walls you circle. Loops in open areas without enclosing anything have no effect.\n\n[i][color=#777777]While you stay on the loop path, you gain an extra [color=#008000]+20% movement speed[/color] and the duration drains at only 25% speed.[/color][/i]\n\nOnce the effect wears off this has a cooldown of [color=#800000]50.0 seconds[/color].",
+    "description_key": "PERK_LOOPINGTHEROOMS_DESC",
+    "display_name": "Looping The Rooms",
+    "display_name_key": "PERK_LOOPINGTHEROOMS_NAME",
+    "icon_path": "assets/ui/perk_icons/entry-door.png",
+    "id": 12,
+    "skill_cooldown_time": 50.0,
+    "slug": "12-looping_the_rooms",
+    "subtypes": [],
+    "tags": [
+      "conditional",
+      "speed"
+    ],
+    "types": [],
+    "unlock_hint": "Reach floor 8.",
+    "unlock_hint_key": "PERK_LOOPINGTHEROOMS_HINT",
+    "visible_in_hud": true
+  },
+  {
+    "description": "Upgrade all your other perks for 1 levels.",
+    "description_key": "PERK_SHOOTINGSTAR_DESC",
+    "display_name": "Shooting Star",
+    "display_name_key": "PERK_SHOOTINGSTAR_NAME",
+    "icon_path": "assets/ui/perk_icons/polar-star.png",
+    "id": 13,
+    "skill_cooldown_time": 0.0,
+    "slug": "13-shooting_star",
+    "subtypes": [],
+    "tags": [],
+    "types": [],
+    "unlock_hint": "",
+    "unlock_hint_key": "",
+    "visible_in_hud": false
+  },
+  {
+    "description": "When [color=#ff0000]EL EDU[/color] is within [color=#007f80]40.0m[/color], you gain up to [i]+8.0m[/i] of [b]sight[/b]. The closer he is, the more you see.",
+    "description_key": "PERK_SEVENTHSENSE_DESC",
+    "display_name": "Seventh Sense",
+    "display_name_key": "PERK_SEVENTHSENSE_NAME",
+    "icon_path": "assets/ui/perk_icons/extra-lucid.png",
+    "id": 14,
+    "skill_cooldown_time": 0.0,
+    "slug": "14-sixth_sense",
+    "subtypes": [],
+    "tags": [
+      "clutch",
+      "conditional",
+      "information"
+    ],
+    "types": [],
+    "unlock_hint": "",
+    "unlock_hint_key": "",
+    "visible_in_hud": false
+  },
+  {
+    "description": "[b]Randomly[/b] picks one of your other perks and transfers [color=#006666]every level in your build[/color] (including this one's) to it, plus a [color=#006666]+25%[/color] bonus. The chosen perk will reach [color=#006666]Lv. 1[/color].\n\n[i][color=#444444]This perk is consumed after use.[/color][/i]",
+    "description_key": "PERK_CONVERGENCE_DESC",
+    "display_name": "Convergence",
+    "display_name_key": "PERK_CONVERGENCE_NAME",
+    "icon_path": "assets/ui/perk_icons/convergence-target.png",
+    "id": 15,
+    "skill_cooldown_time": 0.0,
+    "slug": "15-convergence",
+    "subtypes": [],
+    "tags": [],
+    "types": [],
+    "unlock_hint": "Have at least 10 posters in your collection.",
+    "unlock_hint_key": "PERK_CONVERGENCE_HINT",
+    "visible_in_hud": false
+  },
+  {
+    "description": "[center][i]Omni-Directional Maneuver Gear[/i][/center]\n\nLaunch a hook at any surface within your [b]sight range[/b]. If it hits a [color=#667799]wall[/color], you get pulled to it. If it hits a [color=#669977]window[/color], you vault through it automatically. Can also activate [color=#997755]power switches[/color] and enter [color=#998866]open exits[/color] on arrival. Vaulting a window while being pulled [b]cancels[/b] the hook.\n\nPull speed: [i]12.0 m/s[/i]\n\n[i][color=#777777]Cooldown: 55.0 seconds.[/color][/i]",
+    "description_key": "PERK_ATTACKONEDU_DESC",
+    "display_name": "ODM-Gear",
+    "display_name_key": "PERK_ATTACKONEDU_NAME",
+    "icon_path": "assets/ui/perk_icons/rope-dart.png",
+    "id": 16,
+    "skill_cooldown_time": 55.0,
+    "slug": "16-rocket_jump",
+    "subtypes": [],
+    "tags": [
+      "clutch",
+      "conditional"
+    ],
+    "types": [],
+    "unlock_hint": "Escape from a floor in 30 seconds or less.",
+    "unlock_hint_key": "PERK_ATTACKONEDU_HINT",
+    "visible_in_hud": true
+  },
+  {
+    "description": "Looking directly at [color=#667799]EL EDU[/color] within your sight range slows him by [i]1.5%[/i] and grants you [color=#008000]+0.7% movement speed[/color]. The speed bonus lingers for [color=#008000]0.75s[/color] after losing sight.",
+    "description_key": "PERK_VIGILANTE_DESC",
+    "display_name": "Vigilante",
+    "display_name_key": "PERK_VIGILANTE_NAME",
+    "icon_path": "assets/ui/perk_icons/paranoia.png",
+    "id": 17,
+    "skill_cooldown_time": 0.0,
+    "slug": "17-vigilante",
+    "subtypes": [],
+    "tags": [
+      "clutch",
+      "conditional",
+      "speed"
+    ],
+    "types": [],
+    "unlock_hint": "Let EL EDU have line of sight of you for at least 60 uninterrupted seconds.",
+    "unlock_hint_key": "PERK_VIGILANTE_HINT",
+    "visible_in_hud": true
+  },
+  {
+    "description": "Gain [i]+0.35 m/s[/i] movement speed when in an open area with no walls around you. The bonus lingers for [color=#008000]0.9s[/color] after leaving.",
+    "description_key": "PERK_AGORAPHOBIA_DESC",
+    "display_name": "Agoraphobia",
+    "display_name_key": "PERK_AGORAPHOBIA_NAME",
+    "icon_path": "assets/ui/perk_icons/minions.png",
+    "id": 18,
+    "skill_cooldown_time": 0.0,
+    "slug": "18-agoraphobia",
+    "subtypes": [],
+    "tags": [
+      "conditional",
+      "speed"
+    ],
+    "types": [],
+    "unlock_hint": "",
+    "unlock_hint_key": "",
+    "visible_in_hud": true
+  },
+  {
+    "description": "Vaulting grants up to [i]30.0%[/i] vault speed based on how perpendicular your approach is. Diagonal vaults gain less.",
+    "description_key": "PERK_FOGVETERAN_DESC",
+    "display_name": "Fog Veteran",
+    "display_name_key": "PERK_FOGVETERAN_NAME",
+    "icon_path": "assets/ui/perk_icons/tally-mark-5.png",
+    "id": 19,
+    "skill_cooldown_time": 0.0,
+    "slug": "19-fog_veteran",
+    "subtypes": [],
+    "tags": [
+      "conditional"
+    ],
+    "types": [],
+    "unlock_hint": "Reach floor 6.",
+    "unlock_hint_key": "PERK_FOGVETERAN_HINT",
+    "visible_in_hud": true
+  },
+  {
+    "description": "Pressing a button grants a [color=#ff7f00]+40% movement speed[/color] burst that decays over [color=#808000]2.0s[/color]. When all buttons are powered, traces a path to the furthest exit door.",
+    "description_key": "PERK_LUCKYBURST_DESC",
+    "display_name": "Lucky Burst",
+    "display_name_key": "PERK_LUCKYBURST_NAME",
+    "icon_path": "assets/ui/perk_icons/clover.png",
+    "id": 20,
+    "skill_cooldown_time": 0.0,
+    "slug": "20-lucky_burst",
+    "subtypes": [],
+    "tags": [
+      "conditional",
+      "speed"
+    ],
+    "types": [],
+    "unlock_hint": "Reach floor 4.",
+    "unlock_hint_key": "PERK_LUCKYBURST_HINT",
+    "visible_in_hud": true
+  },
+  {
+    "description": "Increases the chance of [color=#006666]posters[/color] appearing on walls by [color=#006666]+0.5%[/color]. Each poster you pick up grants [color=#006666]1[/color] stacks.\n\nEvery stack gives [color=#008000]+0.25%[/color] movement speed and [color=#008000]+0.5%[/color] sight.\n\n[i][color=#444444]Stacks persist across floors. Current stacks: [/color][color=#006666]0[/color][color=#444444] → [/color][color=#008000]+0.0%[/color][color=#444444] mspd, [/color][color=#008000]+0.0%[/color][color=#444444] sight.[/color][/i]",
+    "description_key": "PERK_COLLECTOR_DESC",
+    "display_name": "Collector",
+    "display_name_key": "PERK_COLLECTOR_NAME",
+    "icon_path": "assets/ui/perk_icons/bookshelf.png",
+    "id": 21,
+    "skill_cooldown_time": 0.0,
+    "slug": "21-collector",
+    "subtypes": [],
+    "tags": [
+      "speed",
+      "information",
+      "stacks"
+    ],
+    "types": [],
+    "unlock_hint": "Have at least 12 posters in your collection.",
+    "unlock_hint_key": "PERK_COLLECTOR_HINT",
+    "visible_in_hud": true
+  },
+  {
+    "description": "Every [color=#006666]unique window[/color] you vault through grants you [color=#006666]1[/color] stacks. Each stack gives [color=#008000]+1.0%[/color] vault speed.\n\n[i][color=#444444]Stacks persist for the whole run. Current stacks: [/color][color=#006666]0[/color][color=#444444] → [/color][color=#008000]+0.0%[/color][color=#444444] vault speed.[/color][/i]",
+    "description_key": "PERK_MUSCLEMEMORY_DESC",
+    "display_name": "Muscle Memory",
+    "display_name_key": "PERK_MUSCLEMEMORY_NAME",
+    "icon_path": "assets/ui/perk_icons/body-balance.png",
+    "id": 22,
+    "skill_cooldown_time": 0.0,
+    "slug": "22-muscle_memory",
+    "subtypes": [],
+    "tags": [
+      "conditional",
+      "stacks"
+    ],
+    "types": [],
+    "unlock_hint": "Vault at least 150 times across all your runs.",
+    "unlock_hint_key": "PERK_MUSCLEMEMORY_HINT",
+    "visible_in_hud": true
+  },
+  {
+    "description": "A pair of [color=#cc0033]3D anaglyph glasses[/color] will spawn somewhere in the maze. Walking into them grants [color=#008000]+1 level[/color] to your next perk selection AND [color=#008000]+8.0m[/color] of sight for the rest of the floor.\n\n[i][color=#777777]The glasses emit their own faint terror radius — trust your eyes, not your ears.[/color][/i]",
+    "description_key": "PERK_ANAGLYPH_DESC",
+    "display_name": "Anaglyph Mindset",
+    "display_name_key": "PERK_ANAGLYPH_NAME",
+    "icon_path": "assets/ui/perk_icons/3d-glasses.png",
+    "id": 23,
+    "skill_cooldown_time": 0.0,
+    "slug": "23-anaglyph_mindset",
+    "subtypes": [],
+    "tags": [
+      "information"
+    ],
+    "types": [],
+    "unlock_hint": "Unlock at least 18 perks.",
+    "unlock_hint_key": "PERK_ANAGLYPH_HINT",
+    "visible_in_hud": true
+  },
+  {
+    "description": "[color=#008000]+8.0m[/color] to your power-button aura reading range.\n\nActivating a [color=#cc8822]power button[/color] also powers every other [color=#cc8822]currently revealed[/color] unpowered button, regardless of distance. The HUD shows how many buttons will chain when you face a valid target.\n\nActivation grants a [color=#008000]+200%[/color] sight burst that linearly decays to 0 over [color=#008000]0.25s[/color].\n\n[i][color=#777777]Cooldown: 70.0s.[/color][/i]",
+    "description_key": "PERK_ELECTRICIAN_DESC",
+    "display_name": "Electrician",
+    "display_name_key": "PERK_ELECTRICIAN_NAME",
+    "icon_path": "assets/ui/perk_icons/electrical-resistance.png",
+    "id": 24,
+    "skill_cooldown_time": 70.0,
+    "slug": "24-electrician",
+    "subtypes": [],
+    "tags": [
+      "information"
+    ],
+    "types": [],
+    "unlock_hint": "Press at least 60 power buttons.",
+    "unlock_hint_key": "PERK_ELECTRICIAN_HINT",
+    "visible_in_hud": true
+  },
+  {
+    "description": "On pick, the floor counter goes back one floor (regardless of level). While equipped: [color=#cc0000]-0.1 m/s[/color] speed and [color=#cc0000]-0.1m[/color] sight, and every [color=#cc0000]0s[/color] your position is briefly revealed to [color=#ff0000]EL EDU[/color].\n\nAfter clearing the next floor, pick any eligible perk, gain [color=#006600]1 levels[/color] of it, and [color=#cc8822]Cursed Star is consumed[/color].",
+    "description_key": "PERK_CURSEDSTAR_DESC",
+    "display_name": "Cursed Star",
+    "display_name_key": "PERK_CURSEDSTAR_NAME",
+    "icon_path": "assets/ui/perk_icons/cursed-star.png",
+    "id": 25,
+    "skill_cooldown_time": 0.0,
+    "slug": "25-cursed_star",
+    "subtypes": [],
+    "tags": [],
+    "types": [],
+    "unlock_hint": "Play at least 55 runs.",
+    "unlock_hint_key": "PERK_CURSEDSTAR_HINT",
+    "visible_in_hud": true
+  },
+  {
+    "description": "[color=#7fbf7f][Virtue][/color] When [color=#006666]33%[/color] or fewer of the floor's power buttons remain, every unpressed button's aura is permanently revealed.",
+    "description_key": "PERK_DILIGENCE_DESC",
+    "display_name": "Diligence",
+    "display_name_key": "PERK_DILIGENCE_NAME",
+    "icon_path": "assets/ui/perk_icons/diligence.png",
+    "id": 26,
+    "skill_cooldown_time": 0.0,
+    "slug": "26-diligence",
+    "subtypes": [
+      "virtue"
+    ],
+    "tags": [
+      "information",
+      "testament"
+    ],
+    "types": [
+      "testament"
+    ],
+    "unlock_hint": "Survive a floor against THE ANGEL.",
+    "unlock_hint_key": "PERK_TESTAMENT_HINT",
+    "visible_in_hud": false
+  },
+  {
+    "description": "[color=#7fbf7f][Virtue][/color] Staying still for [color=#006666]2s[/color] casts this perk. If [color=#ff0000]EL EDU[/color] draws within [color=#006666]16m[/color] of an unpowered button, his aura is revealed to you for [color=#006666]3s[/color]. If the aura is successfully revealed, that unpowered button is also revealed for [color=#006666]90s[/color]. Cooldown of [color=#808000]90s[/color].",
+    "description_key": "PERK_PATIENCE_DESC",
+    "display_name": "Patience",
+    "display_name_key": "PERK_PATIENCE_NAME",
+    "icon_path": "assets/ui/perk_icons/patience.png",
+    "id": 27,
+    "skill_cooldown_time": 90.0,
+    "slug": "27-patience",
+    "subtypes": [
+      "virtue"
+    ],
+    "tags": [
+      "information",
+      "testament"
+    ],
+    "types": [
+      "testament"
+    ],
+    "unlock_hint": "Survive a floor against THE ANGEL.",
+    "unlock_hint_key": "PERK_TESTAMENT_HINT",
+    "visible_in_hud": true
+  },
+  {
+    "description": "[color=#7fbf7f][Virtue][/color] When [color=#ff0000]EL EDU[/color] finishes vaulting a window within [color=#006666]16m[/color] of you, steal [color=#006666]99%[/color] of his current movement speed for [color=#006666]1.5s[/color] — he is slowed by that amount and you gain that exact speed as flat m/s on top of your own. Cooldown of [color=#808000]120s[/color].",
+    "description_key": "PERK_TEMPERANCE_DESC",
+    "display_name": "Temperance",
+    "display_name_key": "PERK_TEMPERANCE_NAME",
+    "icon_path": "assets/ui/perk_icons/temperance.png",
+    "id": 28,
+    "skill_cooldown_time": 120.0,
+    "slug": "28-temperance",
+    "subtypes": [
+      "virtue"
+    ],
+    "tags": [
+      "control",
+      "testament",
+      "clutch",
+      "conditional"
+    ],
+    "types": [
+      "testament"
+    ],
+    "unlock_hint": "Survive a floor against THE ANGEL.",
+    "unlock_hint_key": "PERK_TESTAMENT_HINT",
+    "visible_in_hud": true
+  },
+  {
+    "description": "[color=#7fbf7f][Virtue][/color] Gain [color=#006666]+0.09 m/s[/color] of top-up flat movement speed for every unique perk in your build. Currently: [color=#006666]+0.0 m/s[/color] from 0 perks.",
+    "description_key": "PERK_CHARITY_DESC",
+    "display_name": "Charity",
+    "display_name_key": "PERK_CHARITY_NAME",
+    "icon_path": "assets/ui/perk_icons/charity.png",
+    "id": 29,
+    "skill_cooldown_time": 0.0,
+    "slug": "29-charity",
+    "subtypes": [
+      "virtue"
+    ],
+    "tags": [
+      "mobility",
+      "testament",
+      "speed"
+    ],
+    "types": [
+      "testament"
+    ],
+    "unlock_hint": "Survive a floor against THE ANGEL.",
+    "unlock_hint_key": "PERK_TESTAMENT_HINT",
+    "visible_in_hud": true
+  },
+  {
+    "description": "[color=#cc7777][Sin][/color] Each floor has [color=#cc0000]2 additional buttons[/color] to press. Each powered button this floor grants 1 stack: [color=#cc0000]+0.025 m/s[/color] top-up flat movement speed per stack.",
+    "description_key": "PERK_GREED_DESC",
+    "display_name": "Greed",
+    "display_name_key": "PERK_GREED_NAME",
+    "icon_path": "assets/ui/perk_icons/greed.png",
+    "id": 30,
+    "skill_cooldown_time": 0.0,
+    "slug": "30-greed",
+    "subtypes": [
+      "sin"
+    ],
+    "tags": [
+      "mobility",
+      "testament",
+      "speed"
+    ],
+    "types": [
+      "testament"
+    ],
+    "unlock_hint": "Survive a floor against THE ANGEL.",
+    "unlock_hint_key": "PERK_TESTAMENT_HINT",
+    "visible_in_hud": true
+  },
+  {
+    "description": "[color=#cc7777][Sin][/color] At the beginning of every floor, the aura of every exit door is revealed for [color=#006666]5s[/color].",
+    "description_key": "PERK_PRIDE_DESC",
+    "display_name": "Pride",
+    "display_name_key": "PERK_PRIDE_NAME",
+    "icon_path": "assets/ui/perk_icons/pride.png",
+    "id": 31,
+    "skill_cooldown_time": 0.0,
+    "slug": "31-pride",
+    "subtypes": [
+      "sin"
+    ],
+    "tags": [
+      "information",
+      "testament"
+    ],
+    "types": [
+      "testament"
+    ],
+    "unlock_hint": "Survive a floor against THE ANGEL.",
+    "unlock_hint_key": "PERK_TESTAMENT_HINT",
+    "visible_in_hud": false
+  },
+  {
+    "description": "[color=#cc7777][Sin][/color] During the first [color=#006666]2s[/color] of every floor, [color=#006666]20%[/color] of the floor's power buttons (closest to your spawn) are pressed automatically, equally spaced over the window. Pressings of buttons that are already powered are skipped.",
+    "description_key": "PERK_LAZINESS_DESC",
+    "display_name": "Laziness",
+    "display_name_key": "PERK_LAZINESS_NAME",
+    "icon_path": "assets/ui/perk_icons/laziness.png",
+    "id": 32,
+    "skill_cooldown_time": 0.0,
+    "slug": "32-laziness",
+    "subtypes": [
+      "sin"
+    ],
+    "tags": [
+      "control",
+      "testament"
+    ],
+    "types": [
+      "testament"
+    ],
+    "unlock_hint": "Survive a floor against THE ANGEL.",
+    "unlock_hint_key": "PERK_TESTAMENT_HINT",
+    "visible_in_hud": false
+  },
+  {
+    "description": "[color=#cc7777][Sin][/color] Vaulting a window with [color=#ff0000]EL EDU[/color] within [color=#006666]16m[/color] charges the window for [color=#006666]5s[/color]. If [color=#ff0000]EL EDU[/color] vaults a charged window, his vault takes his natural duration multiplied by [color=#006666]1.5×[/color] PLUS additional time scaling with your invested vault speed. On a successful slowdown, his aura is revealed for [color=#006666]10s[/color]. Cooldown of [color=#808000]80s[/color] (only spent on a successful proc).",
+    "description_key": "PERK_WRATH_DESC",
+    "display_name": "Wrath",
+    "display_name_key": "PERK_WRATH_NAME",
+    "icon_path": "assets/ui/perk_icons/wrath.png",
+    "id": 33,
+    "skill_cooldown_time": 80.0,
+    "slug": "33-wrath",
+    "subtypes": [
+      "sin"
+    ],
+    "tags": [
+      "control",
+      "testament",
+      "conditional"
+    ],
+    "types": [
+      "testament"
+    ],
+    "unlock_hint": "Survive a floor against THE ANGEL.",
+    "unlock_hint_key": "PERK_TESTAMENT_HINT",
+    "visible_in_hud": true
+  },
+  {
+    "description": "[color=#cccc77][Hangout][/color] Standing still for [color=#006666]5.00s[/color] reveals your aura to teammates for [color=#006666]3.00s[/color]. While the aura is live, your voice carries to every teammate anywhere in the labyrinth (telepathy echo).",
+    "description_key": "PERK_FIREFLY_DESC",
+    "display_name": "Firefly",
+    "display_name_key": "PERK_FIREFLY_NAME",
+    "icon_path": "assets/ui/perk_icons/firefly.png",
+    "id": 34,
+    "skill_cooldown_time": 30.0,
+    "slug": "34-firefly",
+    "subtypes": [],
+    "tags": [
+      "conditional",
+      "information"
+    ],
+    "types": [
+      "hangout"
+    ],
+    "unlock_hint": "Multiplayer test perk.",
+    "unlock_hint_key": "PERK_FIREFLY_HINT",
+    "visible_in_hud": true
+  },
+  {
+    "description": "[color=#cccc77][Hangout][/color] When a teammate is within [color=#006666]10m[/color], gain [color=#006666]+0.20 m/s[/color] base speed and share that bonus with teammates in range. If multiple carriers overlap, only the highest single bonus applies — sources never stack.",
+    "description_key": "PERK_BETTERTOGETHER_DESC",
+    "display_name": "Better Together",
+    "display_name_key": "PERK_BETTERTOGETHER_NAME",
+    "icon_path": "assets/ui/perk_icons/better-together.png",
+    "id": 35,
+    "skill_cooldown_time": 0.0,
+    "slug": "35-better_together",
+    "subtypes": [],
+    "tags": [
+      "conditional",
+      "speed"
+    ],
+    "types": [
+      "hangout"
+    ],
+    "unlock_hint": "Co-op proximity speed buff.",
+    "unlock_hint_key": "PERK_BETTERTOGETHER_HINT",
+    "visible_in_hud": true
+  },
+  {
+    "description": "[color=#cccc77][Hangout][/color] For each teammate that escapes the floor, gain bonus base speed. Reaches [color=#006666]+25%[/color] when every teammate is out — [color=#006666]+—[/color] per teammate escaped.",
+    "description_key": "PERK_GREATESCAPE_DESC",
+    "display_name": "Great Escape",
+    "display_name_key": "PERK_GREATESCAPE_NAME",
+    "icon_path": "assets/ui/perk_icons/great-escape.png",
+    "id": 36,
+    "skill_cooldown_time": 0.0,
+    "slug": "36-great_escape",
+    "subtypes": [],
+    "tags": [
+      "conditional",
+      "speed"
+    ],
+    "types": [
+      "hangout"
+    ],
+    "unlock_hint": "Co-op exit-pacing speed buff.",
+    "unlock_hint_key": "PERK_GREATESCAPE_HINT",
+    "visible_in_hud": true
+  },
+  {
+    "description": "[color=#cccc77][Hangout][/color] While [color=#ff0000]EL EDU[/color] is chasing you with line of sight, your allies gain [color=#006666]+8m[/color] power-switch aura range. The effect lingers [color=#006666]3.0s[/color] after the chase or sight breaks.",
+    "description_key": "PERK_LEAVEITTOME_DESC",
+    "display_name": "Leave It To Me",
+    "display_name_key": "PERK_LEAVEITTOME_NAME",
+    "icon_path": "assets/ui/perk_icons/leave-it-to-me.png",
+    "id": 37,
+    "skill_cooldown_time": 0.0,
+    "slug": "37-leave_it_to_me",
+    "subtypes": [],
+    "tags": [
+      "clutch",
+      "conditional",
+      "information"
+    ],
+    "types": [
+      "hangout"
+    ],
+    "unlock_hint": "Hold EL EDU's attention so allies can power switches faster.",
+    "unlock_hint_key": "PERK_LEAVEITTOME_HINT",
+    "visible_in_hud": true
+  },
+  {
+    "description": "[color=#cccc77][Hangout][/color] When the rest of your team has fallen in [color=#ff0000]EL EDU[/color]'s labyrinth, surge with [color=#006666]+500%[/color] base movement speed for [color=#006666]5.0s[/color]. When the surge ends, lose [color=#cc4444]50%[/color] of your sight range for the rest of the floor.",
+    "description_key": "PERK_ULTIMATEDESPAIR_DESC",
+    "display_name": "Ultimate Despair",
+    "display_name_key": "PERK_ULTIMATEDESPAIR_NAME",
+    "icon_path": "assets/ui/perk_icons/despair.png",
+    "id": 38,
+    "skill_cooldown_time": 0.0,
+    "slug": "38-ultimate_despair",
+    "subtypes": [],
+    "tags": [
+      "clutch",
+      "conditional",
+      "speed"
+    ],
+    "types": [
+      "hangout"
+    ],
+    "unlock_hint": "Last-stand burst — pay the cost in vision afterwards.",
+    "unlock_hint_key": "PERK_ULTIMATEDESPAIR_HINT",
+    "visible_in_hud": true
+  },
+  {
+    "description": "Vault speed gains [color=#006666]2%[/color] per metre of your window aura range. Each vault grants [color=#006666]+50%[/color] base movement speed per window in aura range, decaying over [color=#006666]0.5s[/color].",
+    "description_key": "PERK_PINEAPPLEPIZZA_DESC",
+    "display_name": "Pineapple Pizza",
+    "display_name_key": "PERK_PINEAPPLEPIZZA_NAME",
+    "icon_path": "assets/ui/perk_icons/pineapple.png",
+    "id": 39,
+    "skill_cooldown_time": 0.0,
+    "slug": "39-pineapple_pizza",
+    "subtypes": [],
+    "tags": [
+      "speed"
+    ],
+    "types": [],
+    "unlock_hint": "Reach 32m or more of window aura range in a single run.",
+    "unlock_hint_key": "PERK_PINEAPPLEPIZZA_HINT",
+    "visible_in_hud": true
+  },
+  {
+    "description": "[color=#cccc77][Hangout][/color] While you can see [color=#ff0000]EL EDU[/color]'s aura, every ally [color=#006666]anywhere in the maze[/color] sees it too for as long as the reveal lasts. Also extends every aura-reveal you trigger by [color=#006666]25%[/color].",
+    "description_key": "PERK_THEWARNING_DESC",
+    "display_name": "The Warning",
+    "display_name_key": "PERK_THEWARNING_NAME",
+    "icon_path": "assets/ui/perk_icons/the-warning.png",
+    "id": 40,
+    "skill_cooldown_time": 0.0,
+    "slug": "40-the_warning",
+    "subtypes": [],
+    "tags": [
+      "conditional",
+      "information"
+    ],
+    "types": [
+      "hangout"
+    ],
+    "unlock_hint": "Pair with aura-revealing perks to share EL EDU's position with the team.",
+    "unlock_hint_key": "PERK_THEWARNING_HINT",
+    "visible_in_hud": true
+  },
+  {
+    "description": "Having line of sight on an OPEN exit gate and running toward it grants up to [color=#006666]+70%[/color] base movement speed, decaying as you close the distance. Effective range: [color=#006666]40m[/color]. While the exit gates are open, you also gain a flat [color=#006666]+15%[/color] movement speed.",
+    "description_key": "PERK_LETMEOUT_DESC",
+    "display_name": "Let Me Out",
+    "display_name_key": "PERK_LETMEOUT_NAME",
+    "icon_path": "assets/ui/perk_icons/let-me-out.png",
+    "id": 41,
+    "skill_cooldown_time": 0.0,
+    "slug": "41-let_me_out",
+    "subtypes": [],
+    "tags": [
+      "clutch",
+      "conditional",
+      "speed"
+    ],
+    "types": [],
+    "unlock_hint": "Get caught within 32m of an open exit gate.",
+    "unlock_hint_key": "PERK_LETMEOUT_HINT",
+    "visible_in_hud": true
+  },
+  {
+    "description": "Gain [color=#008000]+1 reroll(s)[/color] on every perk-selection screen. Unused rerolls carry over to the next selection, capped at [color=#006666]6[/color] total.",
+    "description_key": "PERK_RAFAEL_DESC",
+    "display_name": "Rafael",
+    "display_name_key": "PERK_RAFAEL_NAME",
+    "icon_path": "assets/ui/perk_icons/rooster.png",
+    "id": 42,
+    "skill_cooldown_time": 0.0,
+    "slug": "42-rafael",
+    "subtypes": [],
+    "tags": [
+      "information"
+    ],
+    "types": [],
+    "unlock_hint": "Unlock at least 24 perks.",
+    "unlock_hint_key": "PERK_RAFAEL_HINT",
+    "visible_in_hud": true
+  },
+  {
+    "description": "Begin every floor with [color=#008000]45.0[/color] charges. While charges remain, every perk on cooldown drains the bank at [color=#006666]1.0× speed[/color] (1 charge = 1 second of cooldown reduction, applied on top of the natural tick). Once the capacitor fully discharges, it deactivates for the rest of the floor. Drain speed caps at 5× at level 5.",
+    "description_key": "PERK_AUXCAP_DESC",
+    "display_name": "Auxiliary Capacitor",
+    "display_name_key": "PERK_AUXCAP_NAME",
+    "icon_path": "assets/ui/perk_icons/auxiliary-capacitor.png",
+    "id": 43,
+    "skill_cooldown_time": 0.0,
+    "slug": "43-auxiliary_capacitor",
+    "subtypes": [],
+    "tags": [
+      "information"
+    ],
+    "types": [],
+    "unlock_hint": "Have 4 perks on cooldown at the same time.",
+    "unlock_hint_key": "PERK_AUXCAP_HINT",
+    "visible_in_hud": true
+  },
+  {
+    "description": "[color=#7fbf7f][Judgement][/color] Powering a button creates a [color=#7fbf7f]blessed zone[/color] of [color=#006666]24m[/color] around it for [color=#006666]10s[/color]. Inside the zone: cooldowns tick [color=#006666]25%[/color] faster (except this perk), allies gain [color=#006666]+25%[/color] speed and [color=#006666]+100%[/color] vault speed, and any non-stealthed PURSUER inside the zone has its aura revealed.",
+    "description_key": "PERK_GIFTOFVIRTUE_DESC",
+    "display_name": "Gift of Virtue",
+    "display_name_key": "PERK_GIFTOFVIRTUE_NAME",
+    "icon_path": "assets/ui/perk_icons/diligence.png",
+    "id": 44,
+    "skill_cooldown_time": 0.0,
+    "slug": "44-gift_of_virtue",
+    "subtypes": [
+      "virtue"
+    ],
+    "tags": [
+      "judgement",
+      "buff"
+    ],
+    "types": [
+      "judgement"
+    ],
+    "unlock_hint": "Reach the third VIRTUE or SIN to be granted the matching JUDGEMENT.",
+    "unlock_hint_key": "PERK_JUDGEMENT_HINT",
+    "visible_in_hud": false
+  },
+  {
+    "description": "[color=#cc7777][Judgement][/color] Adds [color=#006666]+(current floor)[/color] buttons to every floor. Each floor starts with 0 stacks. Any unpowered button within [color=#006666]8m + 1m per stack[/color] of you is auto-pressed; every press (manual or auto) grants [color=#006666]+1 stack[/color]. PURSUERS inside the same radius are slowed by [color=#006666]5%[/color] and have their vault speed reduced by [color=#006666]10%[/color] — but ONLY while they are chasing you.",
+    "description_key": "PERK_BOONOFSIN_DESC",
+    "display_name": "Wages of Sin",
+    "display_name_key": "PERK_BOONOFSIN_NAME",
+    "icon_path": "assets/ui/perk_icons/greed.png",
+    "id": 45,
+    "skill_cooldown_time": 0.0,
+    "slug": "45-boon_of_sin",
+    "subtypes": [
+      "sin"
+    ],
+    "tags": [
+      "judgement",
+      "power"
+    ],
+    "types": [
+      "judgement"
+    ],
+    "unlock_hint": "Reach the third VIRTUE or SIN to be granted the matching JUDGEMENT.",
+    "unlock_hint_key": "PERK_JUDGEMENT_HINT",
+    "visible_in_hud": true
+  }
+]
