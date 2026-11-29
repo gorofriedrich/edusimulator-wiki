@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EDU SIMULATOR tier list</title>
+<meta name="description" content="Perk Tier list for EDU SIMULATOR.">
+
+<link rel="icon" type="image/png" href="../icon.png">
+<link rel="apple-touch-icon" href="../icon.png">
+
+<!-- Share embed: absolute URLs (update the domain if it changes, as in ../index.html). -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EDU SIMULATOR wiki">
+<meta property="og:title" content="EDU SIMULATOR tier list">
+<meta property="og:description" content="Perk Tier list for EDU SIMULATOR.">
+<meta property="og:url" content="https://edusimulator.juanchoso.cl/tierlist/">
+<meta property="og:image" content="https://edusimulator.juanchoso.cl/icon.png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="EDU SIMULATOR tier list">
+<meta name="twitter:description" content="Perk Tier list for EDU SIMULATOR.">
+<meta name="twitter:image" content="https://edusimulator.juanchoso.cl/icon.png">
+<link rel="stylesheet" href="../win98.css">
+<style>
+  .tiers { display: flex; flex-direction: column; gap: 6px; }
+  .tier { display: flex; min-height: 104px; }
+  .tier .letter {
+    flex: 0 0 80px; display: flex; align-items: center; justify-content: center;
+    font-size: 40px; font-weight: bold; border-right: 2px solid var(--grey);
+  }
+  .tier .perks { flex: 1; display: flex; flex-wrap: wrap; gap: 6px; padding: 6px; align-content: flex-start; }
+  .tier .none { color: var(--grey); align-self: center; padding: 0 6px; }
+  .tile {
+    width: 108px; min-height: 90px; padding: 6px 4px;
+    flex-direction: column; gap: 4px; text-align: center; line-height: 1.1;
+  }
+  .tile:active { padding: 7px 3px 5px 5px; }
+  .tile img { width: 44px; height: 44px; }
+  @media (max-width: 560px) {
+    .tier .letter { flex-basis: 48px; font-size: 28px; }
+    .tile { width: calc(50% - 3px); }
+  }
+</style>
+</head>
+<body>
+<section class="win" aria-labelledby="wintitle">
+  <div class="titlebar">
+    <img src="../assets/ui/post_run/start_edu.png" alt="">
+    <span class="caption" id="wintitle">Tier list - EDU SIMULATOR wiki</span>
+  </div>
+  <div class="body">
+    <div class="toolbar" id="modes" role="group" aria-label="Mode"></div>
+    <div class="tiers" id="tiers"></div>
+  </div>
+</section>
+
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="dlgtitle">
+  <section class="win dialog" id="dialog"></section>
+</div>
+
+<nav class="taskbar" aria-label="Wiki sections">
+  <a class="btn start" href="../"><img src="../assets/ui/post_run/start_edu.png" alt=""><span>EDU</span></a>
+  <a class="btn task" href="../">Perks</a>
+  <a class="btn task on" href="./" aria-current="page">Tier list</a>
+  <span class="tray" id="version" title="Game version">v…</span>
+</nav>
+
+<script>
+// The tier list: published Google Sheet (CSV: modo, perk_id, score, tier,
+// runs, winrate), read live in the browser. Perk names and icons come from
+// the wiki's own perks.json. Paths are relative to /tierlist/.
+const TIERLIST_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTeedHbr_xxM1U86LVrdENDhMOrd5TH2XZhc5oZevU83MvF1O22vdz4XJdpyxL7eIkPNqOA03wkzXYX/pub?gid=1650771497&single=true&output=csv";
+const PERKS_URL = "../docs/perks.json";
+const VERSION_URL = "../version.json";
+
+// Tiers shown top to bottom; any other letter in the sheet goes after them.
+const TIER_ORDER = ["S", "A", "B", "C", "D"];
+const TIER_COLOR = { S: "--tier-s", A: "--tier-a", B: "--tier-b", C: "--tier-c", D: "--tier-d" };
+const MODE_LABEL = { solo: "Solo", multi: "Multiplayer" };
+
+const state = { rows: [], perks: new Map(), mode: "" };
+
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+// Same BBCode handling as the perks page.
+function bbcode(text) {
+  let t = esc(text);
+  t = t.replace(/\[color=([#\w]+)\]/gi, (_, c) => `<span style="color:${esc(c)}">`).replace(/\[\/color\]/gi, "</span>");
+  t = t.replace(/\[b\]/gi, "<strong>").replace(/\[\/b\]/gi, "</strong>");
+  t = t.replace(/\[i\]/gi, "<em>").replace(/\[\/i\]/gi, "</em>");
+  t = t.replace(/\[u\]/gi, "<u>").replace(/\[\/u\]/gi, "</u>");
+  t = t.replace(/\[s\]/gi, "<s>").replace(/\[\/s\]/gi, "</s>");
+  t = t.replace(/\[\/?[^\]]+\]/g, "");
+  return t.replace(/\n/g, "<br>");
+}
+
+// CSV with quoted fields ("a,b" and "" escapes).
+function parseCsv(text) {
+  const rows = [];
+  let row = [], field = "", quoted = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (quoted) {
+      if (c === '"' && text[i + 1] === '"') { field += '"'; i++; }
+      else if (c === '"') quoted = false;
+      else field += c;
+    } else if (c === '"') quoted = true;
+    else if (c === ",") { row.push(field); field = ""; }
+    else if (c === "\n" || c === "\r") {
+      if (c === "\r" && text[i + 1] === "\n") i++;
+      row.push(field); rows.push(row); row = []; field = "";
+    } else field += c;
+  }
+  if (field !== "" || row.length) { row.push(field); rows.push(row); }
+  return rows.filter((r) => r.some((v) => v.trim() !== ""));
+}
+
+// A sheet number, with a decimal point or (other locales) a comma.
+const num = (v) => Number(String(v ?? "").trim().replace(",", "."));
+
+// Sheet rows as objects, by the header's column names.
+function toRecords(table) {
+  if (!table.length) return [];
+  const head = table[0].map((h) => h.trim().toLowerCase());
+  const col = (name) => head.indexOf(name);
+  const iMode = col("modo") >= 0 ? col("modo") : col("mode");
+  const iId = col("perk_id"), iScore = col("score"), iTier = col("tier"), iRuns = col("runs"), iWin = col("winrate");
+  return table.slice(1).map((r) => ({
+    mode: (r[iMode] || "").trim().toLowerCase(),
+    id: num(r[iId]),
+    score: Number.isFinite(num(r[iScore])) ? num(r[iScore]) : 0,
+    tier: (r[iTier] || "").trim().toUpperCase(),
+    runs: num(r[iRuns]) || 0,
+    winrate: num(r[iWin]),
+  })).filter((x) => x.mode && Number.isFinite(x.id) && x.tier);
+}
+
+const perkName = (id) => (state.perks.get(id) || {}).display_name || `Perk #${id}`;
+const iconPath = (id) => { const p = state.perks.get(id); return p && p.icon_path ? "../" + p.icon_path : ""; };
+const modeLabel = (m) => MODE_LABEL[m] || m.charAt(0).toUpperCase() + m.slice(1);
+
+function renderControls() {
+  const modes = [...new Set(state.rows.map((r) => r.mode))];
+  const modeEl = document.getElementById("modes");
+  modeEl.innerHTML = "";
+  for (const m of modes) {
+    const b = document.createElement("button");
+    b.className = "btn" + (m === state.mode ? " on" : "");
+    b.setAttribute("aria-pressed", m === state.mode ? "true" : "false");
+    b.textContent = modeLabel(m);
+    b.onclick = () => { state.mode = m; saveView(); render(); };
+    modeEl.appendChild(b);
+  }
+}
+
+function tile(r) {
+  const icon = iconPath(r.id);
+  return `<button class="btn tile" data-id="${r.id}">
+    ${icon ? `<img class="icon" src="${esc(icon)}" alt="" loading="lazy">` : ""}
+    <span class="pname">${esc(perkName(r.id))}</span>
+  </button>`;
+}
+
+function render() {
+  renderControls();
+  const shown = state.rows.filter((r) => r.mode === state.mode);
+  const letters = [...TIER_ORDER, ...[...new Set(shown.map((r) => r.tier))].filter((t) => !TIER_ORDER.includes(t)).sort()];
+  const el = document.getElementById("tiers");
+  el.innerHTML = letters.map((t) => {
+    const inTier = shown.filter((r) => r.tier === t).sort((a, b) => b.score - a.score);
+    const color = `var(${TIER_COLOR[t] || "--tier-other"})`;
+    return `<section class="tier sunken" aria-label="Tier ${esc(t)}">
+      <div class="letter" style="background:${color}">${esc(t)}</div>
+      <div class="perks">${inTier.length ? inTier.map(tile).join("") : `<span class="none">No perks here.</span>`}</div>
+    </section>`;
+  }).join("");
+  for (const b of el.querySelectorAll(".tile")) b.onclick = () => openDetail(Number(b.dataset.id));
+}
+
+function openDetail(id) {
+  const r = state.rows.find((x) => x.mode === state.mode && x.id === id);
+  if (!r) return;
+  const p = state.perks.get(id);
+  const icon = iconPath(id);
+  document.getElementById("dialog").innerHTML = `
+    <div class="titlebar">
+      <span class="caption" id="dlgtitle">${esc(perkName(id))}</span>
+      <button class="btn tb-btn" aria-label="Close" onclick="closeDetail()">×</button>
+    </div>
+    <div class="body">
+      <div class="head">
+        ${icon ? `<img class="icon" src="${esc(icon)}" alt="">` : ""}
+        <div>
+          <h2>${esc(perkName(id))}</h2>
+          <div class="ids">${esc(modeLabel(r.mode))} · Tier ${esc(r.tier)}</div>
+        </div>
+      </div>
+      ${p && p.description ? `<div class="desc sunken">${bbcode(p.description)}</div>` : ""}
+      <div class="actions"><button class="btn" onclick="closeDetail()">OK</button></div>
+    </div>
+  `;
+  document.getElementById("overlay").classList.add("open");
+  document.querySelector("#dialog .actions .btn").focus();
+}
+function closeDetail() { document.getElementById("overlay").classList.remove("open"); }
+document.getElementById("overlay").onclick = (e) => { if (e.target.id === "overlay") closeDetail(); };
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeDetail(); });
+
+// The chosen mode, remembered per browser (optional).
+function saveView() {
+  try { localStorage.setItem("tierlist_view", JSON.stringify({ mode: state.mode })); } catch (_) {}
+}
+function loadView() {
+  try { return JSON.parse(localStorage.getItem("tierlist_view") || "null"); } catch (_) { return null; }
+}
+
+async function boot() {
+  try {
+    const [csv, perks, version] = await Promise.all([
+      fetch(TIERLIST_CSV_URL, { cache: "no-store" }).then((r) => { if (!r.ok) throw new Error("tier list sheet: HTTP " + r.status); return r.text(); }),
+      fetch(PERKS_URL).then((r) => r.ok ? r.json() : []).catch(() => []),
+      fetch(VERSION_URL).then((r) => r.ok ? r.json() : null).catch(() => null),
+    ]);
+    for (const p of (Array.isArray(perks) ? perks : [])) state.perks.set(p.id, p);
+    state.rows = toRecords(parseCsv(csv));
+    if (!state.rows.length) throw new Error("the tier list sheet is empty");
+    const modes = [...new Set(state.rows.map((r) => r.mode))];
+    const saved = loadView();
+    state.mode = saved && modes.includes(saved.mode) ? saved.mode : modes[0];
+    render();
+    if (version && version.game_version) {
+      document.getElementById("version").textContent = "v" + version.game_version;
+    } else {
+      document.getElementById("version").hidden = true;
+    }
+  } catch (err) {
+    document.getElementById("tiers").innerHTML =
+      `<div class="empty">Failed to load the tier list: ${esc(err.message)}</div>`;
+    document.getElementById("version").hidden = true;
+  }
+}
+boot();
+</script>
+</body>
+</html>

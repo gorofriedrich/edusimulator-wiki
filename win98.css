@@ -1,0 +1,173 @@
+/* The wiki's look: the game's Win98 desktop (post-run screen, computer
+   room), drawn with the game's own window art and font. Every url() is
+   relative to this file, at the site root; the files are listed in
+   tools/wiki_site/assets.txt (copied by the workflow and preview.sh). */
+
+@font-face {
+  font-family: "W95FA";
+  src: url("ui/fonts/W95FA.otf") format("opentype");
+  font-display: swap;
+}
+
+:root {
+  --desktop: #008080;
+  --face: #d4d0c8;
+  --title: #000080;
+  --ink: #000000;
+  --shade: #404040;
+  --grey: #808080;
+  --field: #ffffff;
+  --tier-s: #ff7f7f;
+  --tier-a: #ffbf7f;
+  --tier-b: #ffdf7f;
+  --tier-c: #bfef7f;
+  --tier-d: #7fbfff;
+  --tier-other: #c8b8ff;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: var(--desktop);
+  color: var(--ink);
+  font: 16px/1.35 "W95FA", "MS Sans Serif", Tahoma, sans-serif;
+  -webkit-font-smoothing: none;
+  font-smooth: never;
+  padding: 16px 16px 56px;
+  min-height: 100vh;
+}
+img { image-rendering: auto; }
+
+/* ── Windows ─────────────────────────────────────────────────────────── */
+
+.win {
+  position: relative;
+  max-width: 1120px;
+  margin: 0 auto;
+  border-style: solid;
+  border-width: 26px 3px 3px 3px;
+  border-image: url("assets/ui/windows98/window_header.png") 26 3 3 3 fill stretch;
+  background: var(--face);
+}
+.win > .titlebar {
+  position: absolute;
+  top: -23px; left: 0; right: 0; height: 22px;
+  display: flex; align-items: center; gap: 6px;
+  padding: 0 2px 0 4px;
+  color: #fff; font-weight: bold;
+  white-space: nowrap; overflow: hidden;
+}
+.titlebar img { width: 16px; height: 16px; flex: 0 0 auto; }
+.titlebar .caption { overflow: hidden; text-overflow: ellipsis; }
+.titlebar .tb-btn { margin-left: auto; }
+.win > .body { padding: 10px; }
+
+/* ── Buttons ─────────────────────────────────────────────────────────── */
+
+.btn {
+  font: inherit; color: var(--ink); text-decoration: none;
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  min-height: 26px; padding: 2px 12px;
+  background: var(--face);
+  border-style: solid; border-width: 2px;
+  border-image: url("assets/ui/windows98/windows_button.png") 2 fill stretch;
+  cursor: pointer; user-select: none;
+}
+.btn:focus-visible {
+  outline: none;
+  border-image: url("assets/ui/windows98/windows_button_focus_outlined.png") 4 fill stretch;
+  border-width: 4px; padding: 0 10px;
+}
+.btn:active, .btn.on {
+  border-image: url("assets/ui/windows98/windows_button_pressed.png") 2 fill stretch;
+  padding: 3px 11px 1px 13px;
+}
+.btn.on { font-weight: bold; }
+
+/* Small title-bar button (the dialog's close). */
+.tb-btn {
+  width: 18px; height: 16px; min-height: 0; padding: 0;
+  font-size: 14px; line-height: 1; font-weight: bold;
+}
+
+/* ── Fields and frames ───────────────────────────────────────────────── */
+
+.field {
+  font: inherit; color: var(--ink);
+  background: var(--field);
+  border-style: solid; border-width: 2px;
+  border-image: url("assets/ui/windows98/windows_inner_frame.png") 2 stretch;
+  padding: 3px 6px; outline: none;
+}
+.sunken {
+  border-style: solid; border-width: 2px;
+  border-image: url("assets/ui/windows98/windows_inner_frame.png") 2 stretch;
+  background: var(--field);
+}
+
+/* Group box: the etched frame with its label on the line. */
+fieldset.group {
+  margin: 0; padding: 8px 8px 6px;
+  border-style: solid; border-width: 2px;
+  border-image: url("assets/ui/windows98/windows_inner_frame.png") 2 stretch;
+}
+fieldset.group > legend { padding: 0 4px; }
+
+.toolbar { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 10px; }
+.toolbar .field { flex: 1 1 220px; min-width: 0; max-width: 360px; }
+.statusbar {
+  margin-top: 10px; padding: 2px 6px;
+  border-style: solid; border-width: 2px;
+  border-image: url("assets/ui/windows98/windows_inner_frame_inverted.png") 2 fill stretch;
+}
+
+/* Perk icons are white glyphs: black on the grey face, as in the game. */
+.icon { filter: brightness(0); object-fit: contain; }
+
+/* ── Dialog ──────────────────────────────────────────────────────────── */
+
+.overlay {
+  position: fixed; inset: 0; z-index: 50;
+  display: none; align-items: flex-start; justify-content: center;
+  padding: 64px 16px 72px; overflow-y: auto;
+}
+.overlay.open { display: flex; }
+.dialog { width: 100%; max-width: 520px; margin: 0; box-shadow: 4px 4px 0 rgba(0,0,0,.35); }
+.dialog .head { display: flex; gap: 12px; align-items: flex-start; }
+.dialog .head img { width: 64px; height: 64px; flex: 0 0 auto; }
+.dialog h2 { margin: 0 0 2px; font-size: 24px; line-height: 1.1; }
+.dialog .ids { color: var(--shade); }
+.dialog .desc { margin-top: 12px; padding: 8px 10px; }
+.dialog .section { margin-top: 10px; }
+.dialog .section h3 { margin: 0 0 2px; font-size: 16px; }
+.dialog .actions { display: flex; justify-content: flex-end; margin-top: 12px; }
+.dialog .actions .btn { min-width: 84px; }
+
+/* ── Taskbar ─────────────────────────────────────────────────────────── */
+
+.taskbar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+  height: 36px; padding: 4px;
+  display: flex; gap: 4px; align-items: stretch;
+  background: var(--face);
+  border-top: 2px solid #fff;
+  box-shadow: 0 -1px 0 var(--face);
+}
+.taskbar .btn { padding: 0 10px; min-width: 0; }
+.taskbar .start { font-weight: bold; }
+.taskbar .start img { width: 20px; height: 20px; }
+.taskbar .task { flex: 0 1 160px; justify-content: flex-start; overflow: hidden; white-space: nowrap; }
+.taskbar .tray {
+  margin-left: auto; display: flex; align-items: center; padding: 0 10px;
+  border-style: solid; border-width: 2px;
+  border-image: url("assets/ui/windows98/windows_inner_frame_inverted.png") 2 fill stretch;
+  white-space: nowrap;
+}
+
+.empty { padding: 32px 0; text-align: center; color: var(--shade); }
+
+@media (max-width: 560px) {
+  body { padding: 8px 8px 52px; }
+  .taskbar .task { flex-basis: 0; flex-grow: 1; }
+  .taskbar .start span { display: none; }
+}
