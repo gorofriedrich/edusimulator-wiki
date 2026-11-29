@@ -9,11 +9,11 @@
 
 ## Description (Level 1)
 
-> [Hangout] When the rest of your team has fallen in EL EDU's labyrinth, surge with +500% base movement speed for 5.0s. When the surge ends, lose 50% of your sight range for the rest of the floor.
+> [Hangout] When the rest of your team has been caught by EL EDU, surge with +60% movement speed for 30s and see the aura of every button for 1s. When the surge ends, lose 33% of your sight range for the rest of the floor.
 
 ## Unlock
 
-Last-stand burst — pay the cost in vision afterwards.
+Playing together, be the only one to escape a floor with the rest of your team caught.
 
 ---
 [← Back to perks index](./README.md)

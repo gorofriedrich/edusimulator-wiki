@@ -9,9 +9,9 @@
 
 ## Description (Level 1)
 
-> On pick, the floor counter goes back one floor (regardless of level). While equipped: -0.1 m/s speed and -0.1m sight, and every 0s your position is briefly revealed to EL EDU.
+> Picking or leveling it makes you replay the floor you just cleared. While you have it: -0.1 m/s speed, -0.1m sight, and EL EDU always knows where you are.
 > 
-> After clearing the next floor, pick any eligible perk, gain 1 levels of it, and Cursed Star is consumed.
+> Clear the next floor to get 1 levels of any perk you choose, then Cursed Star disappears.
 
 ## Unlock
 

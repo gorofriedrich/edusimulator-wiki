@@ -9,7 +9,9 @@
 
 ## Description (Level 1)
 
-> [Virtue] Staying still for 2s casts this perk. If EL EDU draws within 16m of an unpowered button, his aura is revealed to you for 3s. If the aura is successfully revealed, that unpowered button is also revealed for 90s. Cooldown of 90s.
+> [Virtue] Stand still for 2s to arm it. If EL EDU then comes within 16m of an unpowered button, you see his aura for 3s and that button's for 90s.
+> 
+> Cooldown: 90s.
 
 ## Unlock
 

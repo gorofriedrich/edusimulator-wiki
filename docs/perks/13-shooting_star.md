@@ -9,7 +9,7 @@
 
 ## Description (Level 1)
 
-> Upgrade all your other perks for 1 levels.
+> Upgrade all your other perks by +1 level(s).
 
 ## Unlock
 

@@ -9,7 +9,7 @@
 
 ## Description (Level 1)
 
-> You obtain an additional +*8.0 meters* of **power switch-aura reading range**.
+> You obtain an additional +*8.0 meters* of **button aura reading range**.
 
 ## Unlock
 

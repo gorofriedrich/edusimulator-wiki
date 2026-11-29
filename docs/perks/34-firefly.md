@@ -9,11 +9,11 @@
 
 ## Description (Level 1)
 
-> [Hangout] Standing still for 5.00s reveals your aura to teammates for 3.00s. While the aura is live, your voice carries to every teammate anywhere in the labyrinth (telepathy echo).
+> [Hangout] Standing still for 5.00s shows your aura to teammates for 3.00s. While it shows, every teammate hears your voice, wherever they are.
 
 ## Unlock
 
-Multiplayer test perk.
+Reach floor 3 playing together (online or couch co-op).
 
 ---
 [← Back to perks index](./README.md)

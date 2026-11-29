@@ -9,7 +9,7 @@
 
 ## Description (Level 1)
 
-> [Virtue] Gain +0.09 m/s of top-up flat movement speed for every unique perk in your build. Currently: +0.0 m/s from 0 perks.
+> [Virtue] Gain +0.09 m/s movement speed for every different perk in your build. Currently: +0.0 m/s from 0 perks.
 
 ## Unlock
 

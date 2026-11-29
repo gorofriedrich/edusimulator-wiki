@@ -9,7 +9,7 @@
 
 ## Description (Level 1)
 
-> [Sin] Each floor has 2 additional buttons to press. Each powered button this floor grants 1 stack: +0.025 m/s top-up flat movement speed per stack.
+> [Sin] Each floor has 2 extra buttons. Every button you power this floor gives +0.025 m/s movement speed.
 
 ## Unlock
 

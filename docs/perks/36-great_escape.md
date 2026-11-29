@@ -9,11 +9,11 @@
 
 ## Description (Level 1)
 
-> [Hangout] For each teammate that escapes the floor, gain bonus base speed. Reaches +25% when every teammate is out — +— per teammate escaped.
+> [Hangout] Each teammate who escapes the floor gives you base speed, up to +25% once they're all out.
 
 ## Unlock
 
-Co-op exit-pacing speed buff.
+Reach floor 7 playing together (online or couch co-op).
 
 ---
 [← Back to perks index](./README.md)

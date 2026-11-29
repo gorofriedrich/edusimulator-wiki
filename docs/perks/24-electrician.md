@@ -9,7 +9,7 @@
 
 ## Description (Level 1)
 
-> +8.0m to your power-button aura reading range.
+> +8.0m to your button aura reading range.
 > 
 > Activating a power button also powers every other currently revealed unpowered button, regardless of distance. The HUD shows how many buttons will chain when you face a valid target.
 > 

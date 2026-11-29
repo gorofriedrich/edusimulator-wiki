@@ -9,7 +9,9 @@
 
 ## Description (Level 1)
 
-> [Virtue] When EL EDU finishes vaulting a window within 16m of you, steal 99% of his current movement speed for 1.5s — he is slowed by that amount and you gain that exact speed as flat m/s on top of your own. Cooldown of 120s.
+> [Virtue] When EL EDU finishes a vault within 16m of you, you steal 99% of his speed for 1.5s.
+> 
+> Cooldown: 120s.
 
 ## Unlock
 

@@ -9,11 +9,11 @@
 
 ## Description (Level 1)
 
-> [Hangout] While EL EDU is chasing you with line of sight, your allies gain +8m power-switch aura range. The effect lingers 3.0s after the chase or sight breaks.
+> [Hangout] While EL EDU is chasing you with line of sight, your teammates gain +8m button aura reading range. The effect lingers 3.0s after the chase or sight breaks.
 
 ## Unlock
 
-Hold EL EDU's attention so allies can power switches faster.
+Reach floor 9 playing together (online or couch co-op).
 
 ---
 [← Back to perks index](./README.md)

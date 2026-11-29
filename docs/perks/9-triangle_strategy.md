@@ -9,7 +9,7 @@
 
 ## Description (Level 1)
 
-> Next perk selection will give you options with 3x value, this perk is discarded after consumption.
+> Your next perk selection offers perks at 3x value. Used up after that pick.
 
 ## Unlock
 

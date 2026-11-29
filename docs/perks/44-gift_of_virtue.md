@@ -1,6 +1,6 @@
 # Gift of Virtue
 
-<img align="right" width="120" src="../../assets/ui/perk_icons/diligence.png" alt="Gift of Virtue icon">
+<img align="right" width="120" src="../../assets/ui/perk_icons/angel-wings.png" alt="Gift of Virtue icon">
 
 **ID:** 44  
 **Tags:** `judgement`, `buff`  
@@ -9,7 +9,7 @@
 
 ## Description (Level 1)
 
-> [Judgement] Powering a button creates a blessed zone of 24m around it for 10s. Inside the zone: cooldowns tick 25% faster (except this perk), allies gain +25% speed and +100% vault speed, and any non-stealthed PURSUER inside the zone has its aura revealed.
+> [Judgement] Powering a button blesses a 24m zone around it for 10s. Anyone inside gets cooldowns 25% faster, +25% speed and +100% vault speed, and EL EDU's aura shows while he's inside and not stealthed.
 
 ## Unlock
 

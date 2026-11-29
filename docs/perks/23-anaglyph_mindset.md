@@ -11,7 +11,7 @@
 
 > A pair of 3D anaglyph glasses will spawn somewhere in the maze. Walking into them grants +1 level to your next perk selection AND +8.0m of sight for the rest of the floor.
 > 
-> *The glasses emit their own faint terror radius — trust your eyes, not your ears.*
+> *The glasses give off a faint fake terror radius.*
 
 ## Unlock
 

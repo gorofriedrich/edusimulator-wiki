@@ -2,7 +2,7 @@
 
 _Auto-generated reference — do not edit by hand; this page is regenerated whenever a perk or its translation changes._
 
-**Perks indexed:** 46
+**Perks indexed:** 61
 
 ## All perks (by ID)
 
@@ -52,6 +52,21 @@ _Auto-generated reference — do not edit by hand; this page is regenerated when
 - [43. Auxiliary Capacitor](./43-auxiliary_capacitor.md)
 - [44. Gift of Virtue](./44-gift_of_virtue.md)
 - [45. Wages of Sin](./45-boon_of_sin.md)
+- [46. Gafael](./46-gafael.md)
+- [47. Kernel Panic](./47-kernel_panic.md)
+- [48. Spoken For](./48-spoken_for.md)
+- [49. Bernoulli's Principle](./49-bernoulli.md)
+- [50. Grandma's Savings](./50-grandmas_savings.md)
+- [51. Light Veteran](./51-light_veteran.md)
+- [52. Let Me Take a Selfie](./52-let_me_take_a_selfie.md)
+- [53. Scheming Weasel](./53-scheming_weasel.md)
+- [54. Heretical](./54-heretical.md)
+- [55. Brain Power](./55-brain_power.md)
+- [56. Basics in Behavior](./56-basics_in_behavior.md)
+- [57. Ready Steady Vault](./57-ready_steady_vault.md)
+- [58. Tokyo Flash](./58-tokyo_flash.md)
+- [59. NANOBOOST](./59-nanoboost.md)
+- [60. TELEPATHY](./60-telepathy.md)
 
 ## By tag
 
@@ -66,6 +81,8 @@ _Auto-generated reference — do not edit by hand; this page is regenerated when
 - [Leave It To Me](./37-leave_it_to_me.md)
 - [Ultimate Despair](./38-ultimate_despair.md)
 - [Let Me Out](./41-let_me_out.md)
+- [Basics in Behavior](./56-basics_in_behavior.md)
+- [Tokyo Flash](./58-tokyo_flash.md)
 
 ### `conditional`
 - [Grace](./0-finesse.md)
@@ -93,11 +110,21 @@ _Auto-generated reference — do not edit by hand; this page is regenerated when
 - [Ultimate Despair](./38-ultimate_despair.md)
 - [The Warning](./40-the_warning.md)
 - [Let Me Out](./41-let_me_out.md)
+- [Bernoulli's Principle](./49-bernoulli.md)
+- [Brain Power](./55-brain_power.md)
+- [Basics in Behavior](./56-basics_in_behavior.md)
+- [Tokyo Flash](./58-tokyo_flash.md)
+- [NANOBOOST](./59-nanoboost.md)
+- [TELEPATHY](./60-telepathy.md)
 
 ### `control`
 - [Temperance](./28-temperance.md)
 - [Laziness](./32-laziness.md)
 - [Wrath](./33-wrath.md)
+- [Tokyo Flash](./58-tokyo_flash.md)
+
+### `fusion`
+- [Gafael](./46-gafael.md)
 
 ### `information`
 - [Insight](./3-switchaura_fragment.md)
@@ -118,6 +145,8 @@ _Auto-generated reference — do not edit by hand; this page is regenerated when
 - [The Warning](./40-the_warning.md)
 - [Rafael](./42-rafael.md)
 - [Auxiliary Capacitor](./43-auxiliary_capacitor.md)
+- [Gafael](./46-gafael.md)
+- [Brain Power](./55-brain_power.md)
 
 ### `judgement`
 - [Gift of Virtue](./44-gift_of_virtue.md)
@@ -126,6 +155,7 @@ _Auto-generated reference — do not edit by hand; this page is regenerated when
 ### `mobility`
 - [Charity](./29-charity.md)
 - [Greed](./30-greed.md)
+- [Ready Steady Vault](./57-ready_steady_vault.md)
 
 ### `power`
 - [Wages of Sin](./45-boon_of_sin.md)
@@ -147,10 +177,16 @@ _Auto-generated reference — do not edit by hand; this page is regenerated when
 - [Ultimate Despair](./38-ultimate_despair.md)
 - [Pineapple Pizza](./39-pineapple_pizza.md)
 - [Let Me Out](./41-let_me_out.md)
+- [Spoken For](./48-spoken_for.md)
+- [Bernoulli's Principle](./49-bernoulli.md)
+- [Light Veteran](./51-light_veteran.md)
+- [NANOBOOST](./59-nanoboost.md)
+- [TELEPATHY](./60-telepathy.md)
 
 ### `stacks`
 - [Collector](./21-collector.md)
 - [Muscle Memory](./22-muscle_memory.md)
+- [Ready Steady Vault](./57-ready_steady_vault.md)
 
 ### `testament`
 - [Diligence](./26-diligence.md)
@@ -162,11 +198,19 @@ _Auto-generated reference — do not edit by hand; this page is regenerated when
 - [Laziness](./32-laziness.md)
 - [Wrath](./33-wrath.md)
 
+### `vault`
+- [Spoken For](./48-spoken_for.md)
+
 ### `(no tag)`
 - [Triangle Strategy](./9-triangle_strategy.md)
 - [Shooting Star](./13-shooting_star.md)
 - [Convergence](./15-convergence.md)
 - [Cursed Star](./25-cursed_star.md)
+- [Kernel Panic](./47-kernel_panic.md)
+- [Grandma's Savings](./50-grandmas_savings.md)
+- [Let Me Take a Selfie](./52-let_me_take_a_selfie.md)
+- [Scheming Weasel](./53-scheming_weasel.md)
+- [Heretical](./54-heretical.md)
 
 ## By type
 
@@ -177,6 +221,9 @@ _Auto-generated reference — do not edit by hand; this page is regenerated when
 - [Leave It To Me](./37-leave_it_to_me.md)
 - [Ultimate Despair](./38-ultimate_despair.md)
 - [The Warning](./40-the_warning.md)
+- [Bernoulli's Principle](./49-bernoulli.md)
+- [NANOBOOST](./59-nanoboost.md)
+- [TELEPATHY](./60-telepathy.md)
 
 ### `judgement`
 - [Gift of Virtue](./44-gift_of_virtue.md)
@@ -191,6 +238,11 @@ _Auto-generated reference — do not edit by hand; this page is regenerated when
 - [Pride](./31-pride.md)
 - [Laziness](./32-laziness.md)
 - [Wrath](./33-wrath.md)
+
+### `toy`
+- [Light Veteran](./51-light_veteran.md)
+- [Let Me Take a Selfie](./52-let_me_take_a_selfie.md)
+- [Scheming Weasel](./53-scheming_weasel.md)
 
 ### `(no type)`
 - [Grace](./0-finesse.md)
@@ -223,6 +275,15 @@ _Auto-generated reference — do not edit by hand; this page is regenerated when
 - [Let Me Out](./41-let_me_out.md)
 - [Rafael](./42-rafael.md)
 - [Auxiliary Capacitor](./43-auxiliary_capacitor.md)
+- [Gafael](./46-gafael.md)
+- [Kernel Panic](./47-kernel_panic.md)
+- [Spoken For](./48-spoken_for.md)
+- [Grandma's Savings](./50-grandmas_savings.md)
+- [Heretical](./54-heretical.md)
+- [Brain Power](./55-brain_power.md)
+- [Basics in Behavior](./56-basics_in_behavior.md)
+- [Ready Steady Vault](./57-ready_steady_vault.md)
+- [Tokyo Flash](./58-tokyo_flash.md)
 
 ## By subtype
 
@@ -277,3 +338,18 @@ _Auto-generated reference — do not edit by hand; this page is regenerated when
 - [Let Me Out](./41-let_me_out.md)
 - [Rafael](./42-rafael.md)
 - [Auxiliary Capacitor](./43-auxiliary_capacitor.md)
+- [Gafael](./46-gafael.md)
+- [Kernel Panic](./47-kernel_panic.md)
+- [Spoken For](./48-spoken_for.md)
+- [Bernoulli's Principle](./49-bernoulli.md)
+- [Grandma's Savings](./50-grandmas_savings.md)
+- [Light Veteran](./51-light_veteran.md)
+- [Let Me Take a Selfie](./52-let_me_take_a_selfie.md)
+- [Scheming Weasel](./53-scheming_weasel.md)
+- [Heretical](./54-heretical.md)
+- [Brain Power](./55-brain_power.md)
+- [Basics in Behavior](./56-basics_in_behavior.md)
+- [Ready Steady Vault](./57-ready_steady_vault.md)
+- [Tokyo Flash](./58-tokyo_flash.md)
+- [NANOBOOST](./59-nanoboost.md)
+- [TELEPATHY](./60-telepathy.md)

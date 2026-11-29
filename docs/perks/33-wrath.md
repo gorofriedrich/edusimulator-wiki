@@ -9,7 +9,9 @@
 
 ## Description (Level 1)
 
-> [Sin] Vaulting a window with EL EDU within 16m charges the window for 5s. If EL EDU vaults a charged window, his vault takes his natural duration multiplied by 1.5× PLUS additional time scaling with your invested vault speed. On a successful slowdown, his aura is revealed for 10s. Cooldown of 80s (only spent on a successful proc).
+> [Sin] Vault a window with EL EDU within 16m and it stays charged for 5s. If he vaults it, his vault takes 1.5x longer (more with your vault speed) and his aura shows for 10s.
+> 
+> Cooldown: 80s, only spent when triggered.
 
 ## Unlock
 

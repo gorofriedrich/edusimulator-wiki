@@ -9,11 +9,11 @@
 
 ## Description (Level 1)
 
-> [Hangout] When a teammate is within 10m, gain +0.20 m/s base speed and share that bonus with teammates in range. If multiple carriers overlap, only the highest single bonus applies — sources never stack.
+> [Hangout] With a teammate within 10m, you and your teammates in range get +0.20 m/s base speed. Doesn't stack with another Better Together.
 
 ## Unlock
 
-Co-op proximity speed buff.
+Reach floor 5 playing together (online or couch co-op).
 
 ---
 [← Back to perks index](./README.md)

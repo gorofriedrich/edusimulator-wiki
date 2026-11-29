@@ -9,7 +9,7 @@
 
 ## Description (Level 1)
 
-> Having line of sight on an OPEN exit gate and running toward it grants up to +70% base movement speed, decaying as you close the distance. Effective range: 40m. While the exit gates are open, you also gain a flat +15% movement speed.
+> When the exit gates open, gain +1.5 m/s movement speed for 10s, and every perk on cooldown gets 10% of its cooldown back.
 
 ## Unlock
 

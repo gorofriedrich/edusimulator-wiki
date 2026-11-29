@@ -10,7 +10,7 @@
 ## Description (Level 1)
 
 > Running progressively increases your speed by 2.5% per second up to 15.0%.
-> *Stopping, vaulting* or *fastly turning in another direction* **ends the effect**.
+> *Stopping, vaulting* or *turning sharply* **ends the effect**.
 > 
 > *This has a cooldown of 50.0 seconds.*
 

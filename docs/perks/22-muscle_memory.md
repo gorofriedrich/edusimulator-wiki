@@ -9,7 +9,7 @@
 
 ## Description (Level 1)
 
-> Every unique window you vault through grants you 1 stacks. Each stack gives +1.0% vault speed.
+> Every unique window you vault through grants you 1 stack(s). Each stack gives +1.0% vault speed.
 > 
 > *Stacks persist for the whole run. Current stacks: 0 → +0.0% vault speed.*
 

@@ -9,7 +9,7 @@
 
 ## Description (Level 1)
 
-> Increases the chance of posters appearing on walls by +0.5%. Each poster you pick up grants 1 stacks.
+> Increases the chance of posters appearing on walls by +0.5%. Each poster you pick up grants 1 stack(s).
 > 
 > Every stack gives +0.25% movement speed and +0.5% sight.
 > 

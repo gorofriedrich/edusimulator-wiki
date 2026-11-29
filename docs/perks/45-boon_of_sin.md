@@ -1,6 +1,6 @@
 # Wages of Sin
 
-<img align="right" width="120" src="../../assets/ui/perk_icons/greed.png" alt="Wages of Sin icon">
+<img align="right" width="120" src="../../assets/ui/perk_icons/evil-fork.png" alt="Wages of Sin icon">
 
 **ID:** 45  
 **Tags:** `judgement`, `power`  
@@ -9,7 +9,7 @@
 
 ## Description (Level 1)
 
-> [Judgement] Adds +(current floor) buttons to every floor. Each floor starts with 0 stacks. Any unpowered button within 8m + 1m per stack of you is auto-pressed; every press (manual or auto) grants +1 stack. PURSUERS inside the same radius are slowed by 5% and have their vault speed reduced by 10% — but ONLY while they are chasing you.
+> [Judgement] Every floor has as many extra buttons as its floor number. Unpowered buttons within 8m of you press themselves, and every press grows that radius by 1m for the floor. While EL EDU chases you inside it, he's 5% slower and vaults 10% slower.
 
 ## Unlock
 

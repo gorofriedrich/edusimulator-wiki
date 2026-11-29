@@ -9,9 +9,7 @@
 
 ## Description (Level 1)
 
-> **Randomly** picks one of your other perks and transfers every level in your build (including this one's) to it, plus a +25% bonus. The chosen perk will reach Lv. 1.
-> 
-> *This perk is consumed after use.*
+> _(no description set)_
 
 ## Unlock
 

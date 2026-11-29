@@ -9,7 +9,7 @@
 
 ## Description (Level 1)
 
-> Begin every floor with 45.0 charges. While charges remain, every perk on cooldown drains the bank at 1.0× speed (1 charge = 1 second of cooldown reduction, applied on top of the natural tick). Once the capacitor fully discharges, it deactivates for the rest of the floor. Drain speed caps at 5× at level 5.
+> Every floor starts with 45.0 charges. Perks on cooldown spend them to recharge 1.0x faster (1 charge = 1 second) until the bank runs dry.
 
 ## Unlock
 

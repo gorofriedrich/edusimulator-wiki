@@ -9,7 +9,7 @@
 
 ## Description (Level 1)
 
-> [Sin] During the first 2s of every floor, 20% of the floor's power buttons (closest to your spawn) are pressed automatically, equally spaced over the window. Pressings of buttons that are already powered are skipped.
+> [Sin] In the first 2s of every floor, the 20% of buttons closest to your spawn press themselves.
 
 ## Unlock
 

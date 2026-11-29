@@ -9,11 +9,11 @@
 
 ## Description (Level 1)
 
-> [Hangout] While you can see EL EDU's aura, every ally anywhere in the maze sees it too for as long as the reveal lasts. Also extends every aura-reveal you trigger by 25%.
+> [Hangout] While you can see EL EDU's aura, every teammate anywhere in the maze sees it too for as long as the reveal lasts. Also extends every aura-reveal you trigger by 25%.
 
 ## Unlock
 
-Pair with aura-revealing perks to share EL EDU's position with the team.
+Reach floor 11 playing together (online or couch co-op).
 
 ---
 [← Back to perks index](./README.md)

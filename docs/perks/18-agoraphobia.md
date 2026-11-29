@@ -9,7 +9,7 @@
 
 ## Description (Level 1)
 
-> Gain *+0.35 m/s* movement speed when in an open area with no walls around you. The bonus lingers for 0.9s after leaving.
+> Gain up to *+0.35 m/s* movement speed the farther you are from walls: none when touching one, all of it at 4m or more. Getting closer, it fades over 0.9s.
 
 ## Unlock
 
