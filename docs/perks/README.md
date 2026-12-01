@@ -2,7 +2,7 @@
 
 _Auto-generated reference — do not edit by hand; this page is regenerated whenever a perk or its translation changes._
 
-**Perks indexed:** 61
+**Perks indexed:** 64
 
 ## All perks (by ID)
 
@@ -67,6 +67,9 @@ _Auto-generated reference — do not edit by hand; this page is regenerated when
 - [58. Tokyo Flash](./58-tokyo_flash.md)
 - [59. NANOBOOST](./59-nanoboost.md)
 - [60. TELEPATHY](./60-telepathy.md)
+- [61. BIOTIC RIFLE](./61-biotic_rifle.md)
+- [62. ANATOCISM](./62-anatocism.md)
+- [63. MELTDOWN](./63-meltdown.md)
 
 ## By tag
 
@@ -116,6 +119,7 @@ _Auto-generated reference — do not edit by hand; this page is regenerated when
 - [Tokyo Flash](./58-tokyo_flash.md)
 - [NANOBOOST](./59-nanoboost.md)
 - [TELEPATHY](./60-telepathy.md)
+- [BIOTIC RIFLE](./61-biotic_rifle.md)
 
 ### `control`
 - [Temperance](./28-temperance.md)
@@ -182,6 +186,8 @@ _Auto-generated reference — do not edit by hand; this page is regenerated when
 - [Light Veteran](./51-light_veteran.md)
 - [NANOBOOST](./59-nanoboost.md)
 - [TELEPATHY](./60-telepathy.md)
+- [BIOTIC RIFLE](./61-biotic_rifle.md)
+- [ANATOCISM](./62-anatocism.md)
 
 ### `stacks`
 - [Collector](./21-collector.md)
@@ -211,6 +217,7 @@ _Auto-generated reference — do not edit by hand; this page is regenerated when
 - [Let Me Take a Selfie](./52-let_me_take_a_selfie.md)
 - [Scheming Weasel](./53-scheming_weasel.md)
 - [Heretical](./54-heretical.md)
+- [MELTDOWN](./63-meltdown.md)
 
 ## By type
 
@@ -224,6 +231,8 @@ _Auto-generated reference — do not edit by hand; this page is regenerated when
 - [Bernoulli's Principle](./49-bernoulli.md)
 - [NANOBOOST](./59-nanoboost.md)
 - [TELEPATHY](./60-telepathy.md)
+- [BIOTIC RIFLE](./61-biotic_rifle.md)
+- [MELTDOWN](./63-meltdown.md)
 
 ### `judgement`
 - [Gift of Virtue](./44-gift_of_virtue.md)
@@ -243,6 +252,7 @@ _Auto-generated reference — do not edit by hand; this page is regenerated when
 - [Light Veteran](./51-light_veteran.md)
 - [Let Me Take a Selfie](./52-let_me_take_a_selfie.md)
 - [Scheming Weasel](./53-scheming_weasel.md)
+- [BIOTIC RIFLE](./61-biotic_rifle.md)
 
 ### `(no type)`
 - [Grace](./0-finesse.md)
@@ -284,6 +294,7 @@ _Auto-generated reference — do not edit by hand; this page is regenerated when
 - [Basics in Behavior](./56-basics_in_behavior.md)
 - [Ready Steady Vault](./57-ready_steady_vault.md)
 - [Tokyo Flash](./58-tokyo_flash.md)
+- [ANATOCISM](./62-anatocism.md)
 
 ## By subtype
 
@@ -353,3 +364,6 @@ _Auto-generated reference — do not edit by hand; this page is regenerated when
 - [Tokyo Flash](./58-tokyo_flash.md)
 - [NANOBOOST](./59-nanoboost.md)
 - [TELEPATHY](./60-telepathy.md)
+- [BIOTIC RIFLE](./61-biotic_rifle.md)
+- [ANATOCISM](./62-anatocism.md)
+- [MELTDOWN](./63-meltdown.md)

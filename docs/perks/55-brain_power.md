@@ -9,7 +9,7 @@
 
 ## Description (Level 1)
 
-> Aim at a button's aura for 3.0s, moving or not, to press it from any distance. Your sight shrinks while you focus. Cooldown: 240s.
+> Aim at a button's aura and **hold interact** to lock onto it. Keep holding for 3.0s to press it from any distance. Your sight shrinks to 8.0m meanwhile. Let go and your progress is kept for 1.5s. Cooldown: 240s.
 
 ## Unlock
 
