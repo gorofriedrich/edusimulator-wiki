@@ -1,7 +1,7 @@
 {
-  "game_version": "2.0.4",
+  "game_version": "2.0.5",
   "source_repo": "gorofriedrich/edusimulator",
-  "source_sha": "3534bbf1e3b195f4c126c0df85d4730ad2c8f11d",
-  "source_run": "https://github.com/gorofriedrich/edusimulator/actions/runs/46569420541",
-  "generated_at": "2026-12-01T03:35:07Z"
+  "source_sha": "15c974e177a1e5973f473ffeedcc0eced2c6d868",
+  "source_run": "https://github.com/gorofriedrich/edusimulator/actions/runs/46750725796",
+  "generated_at": "2026-12-01T21:37:58Z"
 }
