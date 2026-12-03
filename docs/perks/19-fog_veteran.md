@@ -9,7 +9,7 @@
 
 ## Description (Level 1)
 
-> Vaulting grants up to *30.0%* vault speed based on how perpendicular your approach is. Diagonal vaults gain less.
+> Vaulting grants up to *45.0%* vault speed based on how perpendicular your approach is. Diagonal vaults gain less.
 
 ## Unlock
 

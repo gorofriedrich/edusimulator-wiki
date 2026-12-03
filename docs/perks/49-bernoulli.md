@@ -9,7 +9,7 @@
 
 ## Description (Level 1)
 
-> [Hangout] While running behind a teammate who runs the same way, within 8.0m, gain +25% movement speed.
+> [Hangout] While running behind a teammate who runs the same way, within 14.0m, gain +25% movement speed.
 
 ## Unlock
 

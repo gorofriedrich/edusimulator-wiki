@@ -1,12 +1,12 @@
 [
   {
-    "description": "Your next window vault has [i]60.0%[/i] additional [b]vaulting speed[/b].\n\n[i][color=#777777]This has a cooldown of 30.0 seconds.[/color][/i]",
+    "description": "Your next window vault has [i]75.0%[/i] additional [b]vaulting speed[/b].\n\n[i][color=#777777]This has a cooldown of 18.0 seconds.[/color][/i]",
     "description_key": "PERK_FINESSE_DESC",
     "display_name": "Grace",
     "display_name_key": "PERK_FINESSE_NAME",
     "icon_path": "assets/ui/perk_icons/leapfrog.png",
     "id": 0,
-    "skill_cooldown_time": 30.0,
+    "skill_cooldown_time": 18.0,
     "slug": "0-finesse",
     "subtypes": [],
     "tags": [
@@ -184,7 +184,7 @@
     "visible_in_hud": true
   },
   {
-    "description": "Running progressively increases your speed by [color=#ff7f00]2.5%[/color] per second up to [color=#ff7f00]15.0%[/color].\n[i]Stopping, vaulting[/i] or [i]turning sharply[/i] [b]ends the effect[/b].\n\n[i][color=#777777]This has a cooldown of 50.0 seconds.[/color][/i]",
+    "description": "Running progressively increases your speed by [color=#ff7f00]2.5%[/color] per second up to [color=#ff7f00]15.0%[/color].\n[i]Stopping, vaulting[/i] or [i]turning sharply[/i] [b]ends the effect[/b].\nButtons and posters let you turn for a moment, with a fading [color=#ff7f00]+50%[/color] burst.\n\n[i][color=#777777]This has a cooldown of 50.0 seconds.[/color][/i]",
     "description_key": "PERK_MARATHON_DESC",
     "display_name": "Marathon",
     "display_name_key": "PERK_MARATHON_NAME",
@@ -350,7 +350,7 @@
     "visible_in_hud": true
   },
   {
-    "description": "Vaulting grants up to [i]30.0%[/i] vault speed based on how perpendicular your approach is. Diagonal vaults gain less.",
+    "description": "Vaulting grants up to [i]45.0%[/i] vault speed based on how perpendicular your approach is. Diagonal vaults gain less.",
     "description_key": "PERK_FOGVETERAN_DESC",
     "display_name": "Fog Veteran",
     "display_name_key": "PERK_FOGVETERAN_NAME",
@@ -688,7 +688,7 @@
     "visible_in_hud": true
   },
   {
-    "description": "[color=#cccc77][Hangout][/color] With a teammate within [color=#006666]10m[/color], you and your teammates in range get [color=#006666]+0.20 m/s[/color] base speed. Doesn't stack with another Better Together.",
+    "description": "[color=#cccc77][Hangout][/color] With a teammate within [color=#006666]14m[/color], you and your teammates in range get [color=#006666]+0.50 m/s[/color] base speed. Doesn't stack with another Better Together.",
     "description_key": "PERK_BETTERTOGETHER_DESC",
     "display_name": "Better Together",
     "display_name_key": "PERK_BETTERTOGETHER_NAME",
@@ -969,7 +969,7 @@
     "visible_in_hud": true
   },
   {
-    "description": "[color=#cccc77][Hangout][/color] While running behind a teammate who runs the same way, within [color=#006666]8.0m[/color], gain [color=#006666]+25%[/color] movement speed.",
+    "description": "[color=#cccc77][Hangout][/color] While running behind a teammate who runs the same way, within [color=#006666]14.0m[/color], gain [color=#006666]+25%[/color] movement speed.",
     "description_key": "PERK_BERNOULLI_DESC",
     "display_name": "Bernoulli's Principle",
     "display_name_key": "PERK_BERNOULLI_NAME",
@@ -1116,7 +1116,7 @@
     "visible_in_hud": true
   },
   {
-    "description": "Each vault gives a stack (max [color=#006666]4[/color]) lasting [color=#006666]3.0s[/color], renewed by each new one. Each stack is [color=#006666]+20%[/color] vault speed, [color=#006666]1.5x[/color] while [color=#ff0000]EL EDU[/color] sees you within [color=#006666]16m[/color].",
+    "description": "Vaulting a window activates it: window auras are hidden and only one nearby window is lit. Vaulting the lit window gives a stack (max [color=#006666]4[/color], [color=#006666]6.0s[/color]): [color=#006666]+20%[/color] vault speed and a [color=#006666]+20%[/color] speed burst per stack, [color=#006666]1.5x[/color] while [color=#ff0000]EL EDU[/color] sees you.\n[i]Extra window reading range extends the stacks.[/i]",
     "description_key": "PERK_READYSTEADY_DESC",
     "display_name": "Ready Steady Vault",
     "display_name_key": "PERK_READYSTEADY_NAME",
@@ -1130,7 +1130,7 @@
       "stacks"
     ],
     "types": [],
-    "unlock_hint": "Vault at least 500 times across all your runs.",
+    "unlock_hint": "Vault at least 50 times across all your runs.",
     "unlock_hint_key": "PERK_READYSTEADY_HINT",
     "visible_in_hud": true
   },
@@ -1219,7 +1219,7 @@
     "visible_in_hud": false
   },
   {
-    "description": "You get [color=#006666]+0.02 m/s[/color] movement speed for every ed$ in your wallet. While on a terror radius, you pay [color=#cc0000]3/2/1 edd$[/color] per second when being at [color=#006666]20/44/90m[/color] of the terror radius source.",
+    "description": "You get [color=#006666]+0.02 m/s[/color] movement speed for every ed$ in your wallet. While on a terror radius, you pay [color=#cc0000]3/2/1 edd$[/color] every 3 s when being at [color=#006666]20/44/60m[/color] of the terror radius source.",
     "description_key": "PERK_ANATOCISM_DESC",
     "display_name": "ANATOCISM",
     "display_name_key": "PERK_ANATOCISM_NAME",

@@ -9,11 +9,12 @@
 
 ## Description (Level 1)
 
-> Each vault gives a stack (max 4) lasting 3.0s, renewed by each new one. Each stack is +20% vault speed, 1.5x while EL EDU sees you within 16m.
+> Vaulting a window activates it: window auras are hidden and only one nearby window is lit. Vaulting the lit window gives a stack (max 4, 6.0s): +20% vault speed and a +20% speed burst per stack, 1.5x while EL EDU sees you.
+> *Extra window reading range extends the stacks.*
 
 ## Unlock
 
-Vault at least 500 times across all your runs.
+Vault at least 50 times across all your runs.
 
 ---
 [← Back to perks index](./README.md)

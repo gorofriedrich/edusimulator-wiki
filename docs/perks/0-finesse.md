@@ -9,9 +9,9 @@
 
 ## Description (Level 1)
 
-> Your next window vault has *60.0%* additional **vaulting speed**.
+> Your next window vault has *75.0%* additional **vaulting speed**.
 > 
-> *This has a cooldown of 30.0 seconds.*
+> *This has a cooldown of 18.0 seconds.*
 
 ## Unlock
 

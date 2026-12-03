@@ -9,7 +9,7 @@
 
 ## Description (Level 1)
 
-> [Hangout] With a teammate within 10m, you and your teammates in range get +0.20 m/s base speed. Doesn't stack with another Better Together.
+> [Hangout] With a teammate within 14m, you and your teammates in range get +0.50 m/s base speed. Doesn't stack with another Better Together.
 
 ## Unlock
 
