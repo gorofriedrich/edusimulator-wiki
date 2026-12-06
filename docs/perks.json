@@ -1075,16 +1075,16 @@
     "types": [],
     "unlock_hint": "Survive THE ANGEL and reach floor 20 in the same run.",
     "unlock_hint_key": "PERK_HERETICAL_HINT",
-    "visible_in_hud": false
+    "visible_in_hud": true
   },
   {
-    "description": "Aim at a button's aura and [b]hold interact[/b] to lock onto it. Keep holding for [color=#006666]3.0s[/color] to press it from any distance. [color=#ff0000]Your sight shrinks[/color] to [color=#006666]8.0m[/color] meanwhile. If you let go, your progress quickly disappears. Cooldown: [color=#006666]240.0s[/color].",
+    "description": "Aim at a button's aura and [b]hold interact[/b] to lock onto it. Keep holding for [color=#006666]3.0s[/color] to press it from any distance. [color=#ff0000]Your sight shrinks[/color] to [color=#006666]8.0m[/color] meanwhile. If you let go, your progress quickly disappears. Cooldown: [color=#006666]120.0s[/color].",
     "description_key": "PERK_BRAINPOWER_DESC",
     "display_name": "Brain Power",
     "display_name_key": "PERK_BRAINPOWER_NAME",
     "icon_path": "assets/ui/perk_icons/psychic-waves.png",
     "id": 55,
-    "skill_cooldown_time": 240.0,
+    "skill_cooldown_time": 120.0,
     "slug": "55-brain_power",
     "subtypes": [],
     "tags": [
